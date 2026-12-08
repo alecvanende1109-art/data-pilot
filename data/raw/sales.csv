@@ -1,0 +1,1237 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price,status
+P00293,21/06/2025 14:00,C0334,Campinas,Moda,Jaqueta,1,249.9,concluido
+P00631,01/04/2025 22:00,C0225,Fortaleza,Casa,Cafeteira,1,279.0,concluido
+P01179,2025-07-06 21:00,C0210,Recife,Livros,Romance,3,49.9,concluido
+P00114,2025-03-29 10:00,C0196,Curitiba,Livros,Livro Técnico,1,119.9,pendente
+P00175,09/05/2025 08:00,C0191,Belo Horizonte,Casa,Jogo de Panelas,1,399.9,Cancelado
+P00423,25/06/2025 19:00,C0352,Belo Horizonte,Eletrônicos,Smartwatch,2,549.0,pendente
+P00761,23/08/2025 12:00,C0157,São Paulo,Esportes,Bola de Futebol,1,119.9,Concluído
+P00507,18/07/2025 15:00,C0024,São Paulo,Casa,Luminária,2,129.9,concluido
+P01078,2025-12-04 22:00,C0307,Porto Alegre,Eletrônicos,Smartwatch,1,549.0,Concluído
+P01056,10/12/2025 09:00,C0274,Curitiba,Moda,Jaqueta,1,249.9,cancelado
+P01173,24/03/2025 16:00,C0374,Curitiba,Casa,Jogo de Panelas,1,399.9,cancelado
+P00329,08/08/2025 11:00,C0068,Fortaleza,Livros,Romance,1,49.9,Cancelado
+P00610,26/06/2025 17:00,C0157,São Paulo,Casa,Luminária,1,129.9,cancelado
+P00933,06/05/2025 16:00,C0285,Rio de Janeiro,Esportes,Tapete de Yoga,1,99.9,Concluído
+P00738,2025-05-01 19:00,C0297,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P00732,30/07/2025 11:00,C0313,Porto Alegre,Esportes,Bola de Futebol,1,119.9, concluído 
+P00701,2025-01-27 10:00,C0244,Rio de Janeiro,Moda,Camiseta,2,59.9,cancelado
+P00169,2025-11-27 18:00,C0186,São Paulo,Casa,Cafeteira,1,279.0,pendente
+P00322,21/10/2025 12:00,C0264,Campinas,Moda,Mochila,2,179.9,concluido
+P01099,07/11/2025 15:00,C0346,Brasília,Casa,Cafeteira,2,279.0,pendente
+P00362,2025-03-21 09:00,C0239,Rio de Janeiro,Casa,Cafeteira,1,279.0,concluido
+P00910,2025-06-29 12:00,C0367,Curitiba,Esportes,Tapete de Yoga,1,99.9,concluido
+P00606,2025-07-21 10:00,C0043,Belo Horizonte,Livros,HQ,2,39.9,Concluído
+P00129,2025-09-08 17:00,C0144,São Paulo,Livros,Romance,1,49.9,Concluído
+P00108,06/12/2025 20:00,C0078,Belo Horizonte,Livros,Box Coleção,1,189.9,Concluído
+P00524,2025-11-30 17:00,C0275,Rio de Janeiro,Casa,Aspirador,1,459.0,concluido
+P00044,23/03/2025 20:00,C0196,Fortaleza,Casa,Luminária,3,129.9,concluido
+P01170,2025-06-11 20:00,C0183,Campinas,Esportes,Tapete de Yoga,2,99.9,concluido
+P00765,10/07/2025 15:00,C0084,Belo Horizonte,Moda,Tênis Casual,1,299.9,concluido
+P00416,20/09/2025 08:00,C0350,São Paulo,Moda,Jaqueta,3,249.9,CONCLUIDO
+P01032,2025-07-29 22:00,C0064,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,concluido
+P00655,19/10/2025 17:00,C0090,São Paulo,Moda,Jaqueta,2,249.9,pendente
+P01094,2025-12-28 15:00,C0182,Salvador,Esportes,Bola de Futebol,1,119.9,concluido
+P00537,2025-08-23 18:00,C0301,Fortaleza,Casa,Luminária,1,129.9,concluido
+P00443,19/09/2025 09:00,C0052,Fortaleza,Casa,Cafeteira,2,279.0,Concluído
+P00221,2025-11-10 13:00,C0316,Salvador,Casa,Luminária,1,129.9,concluido
+P00788,2025-03-13 21:00,C0306,Belo Horizonte,Moda,Mochila,4,179.9,concluido
+P00199,16/12/2025 21:00,C0342,Rio de Janeiro,Livros,Romance,1,49.9,Concluído
+P00926,2025-08-12 10:00,C0271,Rio de Janeiro,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00377,31/10/2025 13:00,C0358,Rio de Janeiro,Casa,Jogo de Panelas,1,399.9, concluído 
+P00232,2025-09-03 11:00,C0276,São Paulo,Livros,HQ,1,39.9,concluido
+P00535,31/03/2025 14:00,C0287,São Paulo,Eletrônicos,Caixa de Som,1,329.9,pendente
+P00680,17/06/2025 15:00,C0032,São Paulo,Eletrônicos,Carregador Turbo,2,89.9,CANCELADO
+P00719,2025-11-19 19:00,C0044,Fortaleza,Livros,Romance,1,49.9,concluido
+P00309,2025-10-02 10:00,C0101,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,Cancelado
+P00102,02/03/2025 18:00,C0256,Brasília,Eletrônicos,Carregador Turbo,1,89.9, concluído 
+P00600,03/06/2025 09:00,C0292,Brasília,Casa,Luminária,2,129.9, concluído 
+P00079,2025-08-18 20:00,C0151,São Paulo,Livros,Box Coleção,2,189.9,concluido
+P00110,08/02/2025 15:00,C0136,Rio de Janeiro,Livros,Livro Técnico,2,119.9,CONCLUIDO
+P00050,17/09/2025 12:00,C0168,Rio de Janeiro,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00940,10/12/2025 15:00,C0181,Campinas,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P00747,2025-09-11 11:00,C0007,Porto Alegre,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00244,20/12/2025 09:00,C0152,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,pendente
+P00860,2025-06-28 09:00,C0146,São Paulo,Casa,Cafeteira,1,279.0,Concluído
+P00932,2025-10-18 14:00,C0326,Belo Horizonte,Casa,Luminária,2,129.9,concluido
+P01176,08/06/2025 16:00,C0045,Belo Horizonte,Eletrônicos,Smartwatch,1,549.0,concluido
+P01080,2025-03-05 16:00,C0279,São Paulo,Eletrônicos,Fone Bluetooth,4,189.9,CONCLUIDO
+P00771,09/09/2025 13:00,C0262,Brasília,Livros,Livro Técnico,3,119.9,concluido
+P00064,2025-08-28 22:00,C0319,Belo Horizonte,Livros,Livro Técnico,3,119.9,CONCLUIDO
+P00782,2025-03-25 08:00,C0215,Curitiba,Casa,Luminária,4,129.9,concluido
+P00045,06/06/2025 21:00,C0117,São Paulo,Livros,HQ,2,39.9,concluido
+P00351,18/03/2025 10:00,C0019,Belo Horizonte,Moda,Jaqueta,3,249.9, concluído 
+P00951,2025-01-15 15:00,C0013,Curitiba,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P00486,03/10/2025 21:00,C0380,Salvador,Eletrônicos,Smartwatch,2,549.0,pendente
+P00324,08/09/2025 10:00,C0138,Curitiba,Casa,Aspirador,1,459.0,concluido
+P00255,2025-06-27 10:00,C0372,Salvador,Casa,Aspirador,1,459.0,CONCLUIDO
+P00567,2025-10-15 14:00,C0084,Porto Alegre,Casa,Aspirador,2,459.0,cancelado
+P00922,2025-03-26 19:00,C0323,Salvador,Moda,Camiseta,2,59.9,Concluído
+P00278,2025-07-27 14:00,C0244,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00124,2025-02-16 20:00,C0136,Belo Horizonte,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00077,2025-09-07 11:00,C0133,Rio de Janeiro,Moda,Tênis Casual,3,299.9, concluído 
+P00219,23/06/2025 16:00,C0074,São Paulo,Livros,HQ,1,39.9,Concluído
+P00495,28/02/2025 10:00,C0291,Recife,Moda,Tênis Casual,3,299.9,pendente
+P01101,23/06/2025 22:00,C0277,Recife,Moda,Camiseta,3,59.9,concluido
+P01145,2025-04-27 14:00,C0181,Porto Alegre,Casa,Cafeteira,1,279.0,Cancelado
+P00399,02/10/2025 18:00,C0244,Curitiba,Livros,Box Coleção,1,189.9,concluido
+P00571,2025-10-01 08:00,C0053,São Paulo,Casa,Cafeteira,1,279.0,Concluído
+P00297,2025-07-29 18:00,C0325,Rio de Janeiro,Moda,Camiseta,1,59.9,concluido
+P00366,2025-02-18 15:00,C0072,São Paulo,Esportes,Tapete de Yoga,1,99.9,cancelado
+P00815,2025-01-11 16:00,C0236,Porto Alegre,Moda,Tênis Casual,1,299.9,Concluído
+P00429,07/09/2025 13:00,C0091,Rio de Janeiro,Casa,Cafeteira,1,279.0,Concluído
+P00267,14/07/2025 15:00,C0184,Rio de Janeiro,Moda,Mochila,1,179.9,CANCELADO
+P00498,19/08/2025 13:00,C0157,Porto Alegre,Moda,Jaqueta,1,249.9,Concluído
+P00962,02/05/2025 16:00,C0287,Recife,Casa,Cafeteira,1,279.0,concluido
+P01000,21/07/2025 19:00,C0123,Fortaleza,Esportes,Garrafa Térmica,1,79.9,CANCELADO
+P01082,07/11/2025 16:00,C0353,São Paulo,Moda,Mochila,2,179.9,concluido
+P00234,21/02/2025 18:00,C0003,Campinas,Moda,Jaqueta,4,249.9,concluido
+P00071,31/10/2025 19:00,C0125,São Paulo,Casa,Cafeteira,2,279.0,Cancelado
+P00549,2025-10-22 18:00,C0052,Porto Alegre,Esportes,Tapete de Yoga,2,99.9,Concluído
+P00024,2025-08-05 14:00,C0374,São Paulo,Livros,HQ,2,39.9,CONCLUIDO
+P00156,2025-08-12 21:00,C0224,Curitiba,Moda,Camiseta,1,59.9,concluido
+P00948,04/03/2025 18:00,C0254,Rio de Janeiro,Livros,HQ,2,39.9,CANCELADO
+P00059,2025-11-17 11:00,C0040,Porto Alegre,Moda,Jaqueta,1,249.9,concluido
+P00431,2025-07-16 08:00,C0103,Salvador,Livros,Box Coleção,4,189.9,CANCELADO
+P00971,2025-12-31 09:00,C0067,Salvador,Esportes,Bola de Futebol,1,119.9,concluido
+P00644,2025-07-29 15:00,C0308,São Paulo,Livros,Box Coleção,3,189.9,concluido
+P00345,06/05/2025 09:00,C0060,Rio de Janeiro,Casa,Cafeteira,2,279.0,concluido
+P00632,07/08/2025 14:00,C0312,Salvador,Livros,Livro Técnico,1,119.9,concluido
+P00082,2025-04-21 19:00,C0371,Curitiba,Casa,Jogo de Panelas,2,399.9,CONCLUIDO
+P00378,16/10/2025 11:00,C0253,Belo Horizonte,Moda,Tênis Casual,1,299.9,concluido
+P01040,19/02/2025 09:00,C0214,Belo Horizonte,Livros,Romance,2,49.9, concluído 
+P00671,12/04/2025 19:00,C0274,São Paulo,Moda,Mochila,3,179.9,cancelado
+P00310,02/11/2025 14:00,C0301,São Paulo,Esportes,Halteres 5kg,1,149.9,Concluído
+P00554,2025-05-26 13:00,C0262,Belo Horizonte,Esportes,Tapete de Yoga,2,99.9,CANCELADO
+P00885,2025-02-01 16:00,C0296,Rio de Janeiro,Livros,Livro Técnico,1,119.9,CANCELADO
+P00197,23/09/2025 14:00,C0061,São Paulo,Casa,Aspirador,1,459.0,Concluído
+P00343,2025-05-23 09:00,C0262,Brasília,Esportes,Tapete de Yoga,4,99.9,concluido
+P00894,28/12/2025 08:00,C0225,Salvador,Esportes,Garrafa Térmica,4,79.9,cancelado
+P00171,05/12/2025 13:00,C0317,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00241,2025-09-21 13:00,C0343,São Paulo,Livros,Box Coleção,4,189.9,Concluído
+P00052,18/04/2025 14:00,C0311,Porto Alegre,Moda,Mochila,1,179.9,Concluído
+P00480,01/08/2025 16:00,C0048,Rio de Janeiro,Eletrônicos,Smartwatch,3,549.0,CONCLUIDO
+P00666,2025-04-13 11:00,C0273,Rio de Janeiro,Casa,Luminária,1,129.9,concluido
+P00819,2025-05-28 12:00,C0294,Rio de Janeiro,Eletrônicos,Smartwatch,1,549.0, concluído 
+P01149,23/02/2025 12:00,C0339,Rio de Janeiro,Moda,Mochila,1,179.9,pendente
+P00440,25/05/2025 09:00,C0255,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P01198,26/12/2025 17:00,C0051,Campinas,Livros,HQ,2,39.9,concluido
+P01129,15/09/2025 19:00,C0133,Rio de Janeiro,Eletrônicos,Carregador Turbo,1,89.9, concluído 
+P00381,2025-09-27 21:00,C0038,Rio de Janeiro,Casa,Cafeteira,3,279.0,concluido
+P01106,2025-08-29 14:00,C0187,Rio de Janeiro,Moda,Tênis Casual,1,299.9,cancelado
+P00055,01/08/2025 22:00,C0100,Porto Alegre,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P01011,19/02/2025 20:00,C0341,São Paulo,Eletrônicos,Smartwatch,1,549.0,Concluído
+P01002,08/07/2025 09:00,C0259,Salvador,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00693,10/11/2025 08:00,C0274,Salvador,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00057,2025-03-04 15:00,C0238,Porto Alegre,Esportes,Tapete de Yoga,4,99.9,CONCLUIDO
+P00087,02/03/2025 16:00,C0311,Curitiba,Eletrônicos,Smartwatch,2,549.0,cancelado
+P00661,2025-09-26 12:00,C0192,Salvador,Moda,Tênis Casual,2,299.9,pendente
+P00711,18/07/2025 13:00,C0133,Brasília,Eletrônicos,Carregador Turbo,1,89.9,Concluído
+P00110,08/02/2025 15:00,C0136,Rio de Janeiro,Livros,Livro Técnico,2,119.9,CONCLUIDO
+P00616,2025-07-18 18:00,C0338,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00372,26/11/2025 22:00,C0128,Curitiba,Livros,Livro Técnico,2,119.9,cancelado
+P01012,15/06/2025 16:00,C0320,São Paulo,Eletrônicos,Caixa de Som,1,329.9,pendente
+P01046,06/09/2025 15:00,C0310,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,CANCELADO
+P00462,2025-02-25 20:00,C0325,Recife,Casa,Luminária,1,129.9,cancelado
+P00877,2025-08-11 16:00,C0203,São Paulo,Moda,Camiseta,1,59.9,Concluído
+P00248,2025-03-01 18:00,C0299,Belo Horizonte,Esportes,Bola de Futebol,3,119.9,Concluído
+P00652,29/12/2025 12:00,C0001,São Paulo,Esportes,Tapete de Yoga,1,99.9,cancelado
+P00436,05/03/2025 13:00,C0020,Rio de Janeiro,Esportes,Tapete de Yoga,2,99.9,cancelado
+P00266,2025-09-03 22:00,C0310,Porto Alegre,Casa,Cafeteira,1,279.0,concluido
+P00542,2025-12-13 18:00,C0004,Salvador,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00430,2025-10-23 20:00,C0046,São Paulo,Casa,Jogo de Panelas,1,399.9,Concluído
+P00931,18/05/2025 16:00,C0346,São Paulo,Casa,Cafeteira,2,279.0,CONCLUIDO
+P01090,29/10/2025 21:00,C0049,Belo Horizonte,Casa,Luminária,2,129.9,Cancelado
+P00391,23/06/2025 17:00,C0248,Porto Alegre,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P00428,2025-03-12 11:00,C0292,Fortaleza,Eletrônicos,Smartwatch,4,549.0,concluido
+P00715,22/10/2025 08:00,C0252,Belo Horizonte,Moda,Jaqueta,1,249.9, concluído 
+P00842,25/07/2025 11:00,C0161,Curitiba,Casa,Cafeteira,1,279.0,concluido
+P00299,04/07/2025 19:00,C0275,Curitiba,Livros,Romance,3,49.9,concluido
+P01158,10/07/2025 08:00,C0340,Curitiba,Eletrônicos,Carregador Turbo,1,89.9,CONCLUIDO
+P00781,20/09/2025 19:00,C0133,São Paulo,Eletrônicos,Caixa de Som,1,329.9,concluido
+P01001,2025-12-08 22:00,C0372,Porto Alegre,Esportes,Halteres 5kg,1,149.9,Concluído
+P00590,28/08/2025 20:00,C0185,Belo Horizonte,Livros,Romance,3,49.9,Concluído
+P01190,2025-12-21 17:00,C0006,Curitiba,Livros,HQ,3,39.9,concluido
+P00979,2025-08-07 15:00,C0210,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,concluido
+P00546,2025-06-11 19:00,C0346,São Paulo,Esportes,Bola de Futebol,1,119.9,concluido
+P00452,27/06/2025 18:00,C0198,São Paulo,Casa,Aspirador,2,459.0,CANCELADO
+P00406,2025-01-20 10:00,C0074,Curitiba,Esportes,Bola de Futebol,2,119.9,Concluído
+P00421,18/03/2025 16:00,C0030,Recife,Moda,Tênis Casual,2,299.9,CONCLUIDO
+P00359,2025-12-25 22:00,C0044,Curitiba,Esportes,Bola de Futebol,1,119.9,CONCLUIDO
+P00944,2025-02-26 21:00,C0257,Belo Horizonte,Casa,Aspirador,1,459.0,CONCLUIDO
+P00989,2025-10-18 20:00,C0072,São Paulo,Esportes,Garrafa Térmica,4,79.9,concluido
+P00222,2025-12-29 17:00,C0009,Rio de Janeiro,Esportes,Bola de Futebol,2,119.9,Pendente
+P00193,21/05/2025 18:00,C0030,São Paulo,Moda,Jaqueta,2,249.9,concluido
+P00848,2025-04-25 19:00,C0137,São Paulo,Livros,Romance,1,49.9,concluido
+P00694,04/08/2025 13:00,C0151,São Paulo,Livros,HQ,1,39.9,pendente
+P00011,2025-05-16 10:00,C0288,Belo Horizonte,Livros,Livro Técnico,2,119.9,Concluído
+P00148,2025-09-29 11:00,C0233,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,189.9, concluído 
+P00520,2025-07-09 21:00,C0272,Rio de Janeiro,Livros,Box Coleção,3,189.9,Concluído
+P00978,2025-03-10 20:00,C0228,Belo Horizonte,Esportes,Garrafa Térmica,1,79.9,concluido
+P00463,04/12/2025 17:00,C0069,Campinas,Livros,Box Coleção,1,189.9, concluído 
+P00746,21/01/2025 15:00,C0259,São Paulo,Livros,Romance,1,49.9,Concluído
+P00873,2025-01-24 16:00,C0218,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,189.9, concluído 
+P00210,2025-06-02 15:00,C0031,São Paulo,Casa,Aspirador,1,459.0,Concluído
+P00737,23/01/2025 09:00,C0276,São Paulo,Esportes,Bola de Futebol,2,119.9,Concluído
+P00849,25/05/2025 19:00,C0215,São Paulo,Casa,Jogo de Panelas,2,399.9,concluido
+P00466,23/07/2025 13:00,C0232,Recife,Casa,Luminária,1,129.9,CONCLUIDO
+P00276,04/05/2025 11:00,C0130,Recife,Eletrônicos,Smartwatch,1,549.0,concluido
+P00754,14/06/2025 13:00,C0258,Porto Alegre,Casa,Jogo de Panelas,1,399.9,concluido
+P00967,2025-05-29 15:00,C0300,Brasília,Eletrônicos,Smartwatch,1,549.0,Pendente
+P00353,02/04/2025 11:00,C0024,Brasília,Eletrônicos,Fone Bluetooth,1,189.9,Concluído
+P00618,12/04/2025 16:00,C0288,Brasília,Eletrônicos,Smartwatch,1,549.0,concluido
+P00807,09/02/2025 18:00,C0253,Salvador,Esportes,Garrafa Térmica,1,79.9,CONCLUIDO
+P00313,2025-10-12 10:00,C0072,São Paulo,Esportes,Tapete de Yoga,2,99.9,CONCLUIDO
+P00136,11/11/2025 08:00,C0338,Belo Horizonte,Livros,Livro Técnico,1,119.9,Pendente
+P00209,2025-11-13 18:00,C0322,Belo Horizonte,Esportes,Bola de Futebol,2,119.9,concluido
+P00845,11/01/2025 08:00,C0332,Curitiba,Esportes,Tapete de Yoga,1,99.9,concluido
+P00494,19/04/2025 14:00,C0263,São Paulo,Casa,Luminária,1,129.9,CONCLUIDO
+P00599,2025-02-18 08:00,C0080,São Paulo,Moda,Tênis Casual,1,299.9,CONCLUIDO
+P01133,29/07/2025 22:00,C0167,Campinas,Moda,Tênis Casual,2,299.9,concluido
+P00291,2025-08-04 12:00,C0040,Rio de Janeiro,Livros,HQ,3,39.9, concluído 
+P00159,2025-11-18 15:00,C0289,Salvador,Eletrônicos,Smartwatch,1,549.0,pendente
+P00141,07/08/2025 13:00,C0192,Brasília,Eletrônicos,Caixa de Som,2,329.9,Concluído
+P01033,28/06/2025 16:00,C0326,Porto Alegre,Livros,HQ,2,39.9,CONCLUIDO
+P00298,07/02/2025 15:00,C0246,Curitiba,Livros,Box Coleção,1,189.9,pendente
+P00662,05/09/2025 22:00,C0098,Rio de Janeiro,Livros,Romance,1,49.9,Cancelado
+P00972,03/11/2025 14:00,C0126,Brasília,Moda,Mochila,2,179.9,CONCLUIDO
+P01073,26/08/2025 21:00,C0196,São Paulo,Livros,Romance,2,49.9,concluido
+P00768,19/12/2025 09:00,C0021,São Paulo,Livros,HQ,1,39.9,concluido
+P00713,2025-08-15 19:00,C0018,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P01025,2025-05-01 16:00,C0372,Belo Horizonte,Esportes,Tapete de Yoga,1,99.9,concluido
+P00622,02/08/2025 11:00,C0219,Campinas,Esportes,Tapete de Yoga,3,99.9,concluido
+P01137,08/07/2025 10:00,C0048,Belo Horizonte,Casa,Aspirador,1,459.0,cancelado
+P01166,2025-05-19 09:00,C0186,Curitiba,Livros,Livro Técnico,2,119.9,concluido
+P00623,2025-04-16 18:00,C0278,Porto Alegre,Esportes,Tapete de Yoga,1,99.9,concluido
+P00211,10/06/2025 21:00,C0376,Campinas,Moda,Tênis Casual,1,299.9,concluido
+P00583,2025-10-05 19:00,C0291,São Paulo,Livros,HQ,1,39.9, concluído 
+P00185,26/06/2025 11:00,C0322,São Paulo,Moda,Camiseta,1,59.9,cancelado
+P00271,24/08/2025 10:00,C0181,São Paulo,Livros,Box Coleção,2,189.9,Concluído
+P00260,2025-11-17 18:00,C0254,São Paulo,Esportes,Tapete de Yoga,1,99.9,CONCLUIDO
+P00164,13/02/2025 16:00,C0021,São Paulo,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00893,24/01/2025 20:00,C0137,Fortaleza,Moda,Mochila,3,179.9,Cancelado
+P00995,10/08/2025 21:00,C0244,São Paulo,Casa,Luminária,1,129.9,concluido
+P00157,24/04/2025 13:00,C0040,Belo Horizonte,Moda,Mochila,1,179.9,Concluído
+P00677,2025-02-03 13:00,C0356,Curitiba,Livros,Box Coleção,2,189.9,Concluído
+P00614,15/11/2025 19:00,C0356,Porto Alegre,Moda,Jaqueta,1,249.9,CONCLUIDO
+P00368,2025-01-12 09:00,C0331,Rio de Janeiro,Moda,Camiseta,1,59.9,pendente
+P00562,28/08/2025 21:00,C0140,Belo Horizonte,Moda,Jaqueta,1,249.9,pendente
+P00200,31/12/2025 19:00,C0327,São Paulo,Moda,Tênis Casual,1,299.9,concluido
+P00974,2025-04-18 19:00,C0241,Salvador,Esportes,Bola de Futebol,2,119.9,concluido
+P00999,02/04/2025 22:00,C0222,Rio de Janeiro,Livros,Livro Técnico,3,119.9,concluido
+P01055,2025-08-11 19:00,C0168,Fortaleza,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P00718,2025-05-29 18:00,C0284,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00328,24/01/2025 09:00,C0236,São Paulo,Moda,Camiseta,3,59.9,concluido
+P00334,2025-11-25 18:00,C0272,Curitiba,Livros,Livro Técnico,2,119.9,concluido
+P00911,17/06/2025 16:00,C0185,Rio de Janeiro,Casa,Cafeteira,1,279.0,Concluído
+P01066,2025-10-08 14:00,C0348,Belo Horizonte,Casa,Cafeteira,1,279.0,concluido
+P01199,23/02/2025 15:00,C0320,Brasília,Eletrônicos,Carregador Turbo,1,89.9,Concluído
+P00245,21/08/2025 19:00,C0192,Rio de Janeiro,Livros,Livro Técnico,1,119.9,Concluído
+P00468,18/12/2025 13:00,C0068,Campinas,Casa,Luminária,2,129.9,pendente
+P01182,2025-02-07 11:00,C0237,Porto Alegre,Esportes,Bola de Futebol,1,119.9,Concluído
+P00304,2025-08-22 20:00,C0248,Rio de Janeiro,Moda,Mochila,1,179.9, concluído 
+P01061,2025-02-24 14:00,C0236,Rio de Janeiro,Esportes,Tapete de Yoga,2,99.9,concluido
+P00786,22/04/2025 10:00,C0097,Salvador,Casa,Cafeteira,1,279.0, concluído 
+P01179,2025-07-06 21:00,C0210,Recife,Livros,Romance,3,49.9,concluido
+P00295,2025-06-16 14:00,C0202,Rio de Janeiro,Esportes,Tapete de Yoga,3,99.9,concluido
+P00594,2025-04-03 16:00,C0173,Porto Alegre,Eletrônicos,Smartwatch,1,549.0,CONCLUIDO
+P00552,01/09/2025 21:00,C0231,Salvador,Casa,Luminária,1,129.9,concluido
+P01107,2025-12-03 21:00,C0072,Rio de Janeiro,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00097,2025-03-24 13:00,C0254,São Paulo,Moda,Camiseta,3,59.9,cancelado
+P00917,2025-05-31 15:00,C0074,São Paulo,Moda,Mochila,1,179.9,concluido
+P00875,2025-01-24 09:00,C0361,São Paulo,Casa,Aspirador,1,459.0,Concluído
+P00179,27/05/2025 22:00,C0357,Recife,Casa,Cafeteira,2,279.0,Concluído
+P00032,2025-11-14 09:00,C0299,Curitiba,Esportes,Garrafa Térmica,1,79.9,concluido
+P00382,2025-06-04 13:00,C0081,Salvador,Eletrônicos,Caixa de Som,1,329.9,CONCLUIDO
+P01020,2025-01-31 10:00,C0152,São Paulo,Esportes,Garrafa Térmica,1,79.9,CONCLUIDO
+P00364,21/04/2025 21:00,C0076,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00595,09/10/2025 13:00,C0212,Salvador,Moda,Mochila,1,179.9, concluído 
+P01104,2025-02-24 08:00,C0370,São Paulo,Moda,Mochila,1,179.9,concluido
+P00947,07/08/2025 18:00,C0333,São Paulo,Livros,Romance,3,49.9,Concluído
+P00395,16/04/2025 10:00,C0042,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,189.9,cancelado
+P01024,09/04/2025 08:00,C0073,Brasília,Livros,Romance,1,49.9,concluido
+P00817,08/09/2025 09:00,C0106,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,cancelado
+P00089,2025-11-17 11:00,C0042,São Paulo,Eletrônicos,Smartwatch,1,549.0,concluido
+P00919,2025-09-04 17:00,C0232,Fortaleza,Eletrônicos,Carregador Turbo,2,89.9,Concluído
+P00707,29/06/2025 11:00,C0129,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00383,31/03/2025 19:00,C0356,Fortaleza,Livros,HQ,2,39.9,concluido
+P01003,2025-09-17 08:00,C0038,Curitiba,Moda,Tênis Casual,2,299.9,Concluído
+P00433,16/07/2025 16:00,C0086,São Paulo,Casa,Cafeteira,1,279.0,pendente
+P00651,08/03/2025 17:00,C0267,Porto Alegre,Esportes,Halteres 5kg,1,149.9,cancelado
+P00740,2025-08-30 17:00,C0224,São Paulo,Casa,Cafeteira,3,279.0,Concluído
+P00333,16/07/2025 09:00,C0053,São Paulo,Eletrônicos,Smartwatch,1,549.0,concluido
+P00060,2025-03-12 10:00,C0356,São Paulo,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00290,2025-12-17 14:00,C0138,Rio de Janeiro,Casa,Jogo de Panelas,1,399.9,concluido
+P01114,28/12/2025 20:00,C0359,Salvador,Casa,Aspirador,2,459.0,concluido
+P00804,2025-11-26 14:00,C0342,Curitiba,Moda,Mochila,1,179.9,Concluído
+P00487,2025-08-24 19:00,C0045,São Paulo,Casa,Cafeteira,1,279.0,concluido
+P00645,2025-01-26 10:00,C0335,Rio de Janeiro,Esportes,Tapete de Yoga,1,99.9,concluido
+P00667,2025-05-21 09:00,C0319,Belo Horizonte,Casa,Jogo de Panelas,1,399.9,Concluído
+P00927,2025-05-27 10:00,C0046,São Paulo,Eletrônicos,Smartwatch,4,549.0,CONCLUIDO
+P00840,2025-03-24 19:00,C0034,Rio de Janeiro,Livros,Romance,2,49.9,cancelado
+P00287,2025-06-07 15:00,C0139,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,Concluído
+P00696,2025-05-27 15:00,C0259,São Paulo,Esportes,Garrafa Térmica,2,79.9,concluido
+P00797,2025-07-01 14:00,C0264,São Paulo,Eletrônicos,Smartwatch,1,549.0,Pendente
+P01092,2025-09-02 17:00,C0005,Porto Alegre,Esportes,Bola de Futebol,2,119.9,CONCLUIDO
+P00084,24/12/2025 10:00,C0252,São Paulo,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00130,2025-02-20 18:00,C0331,Rio de Janeiro,Casa,Luminária,1,129.9,concluido
+P00668,19/05/2025 10:00,C0146,Curitiba,Esportes,Halteres 5kg,1,149.9,concluido
+P00356,19/03/2025 08:00,C0013,São Paulo,Esportes,Tapete de Yoga,1,99.9,Cancelado
+P00959,2025-11-23 16:00,C0216,Belo Horizonte,Casa,Jogo de Panelas,2,399.9,concluido
+P00478,21/01/2025 10:00,C0306,São Paulo,Livros,Livro Técnico,3,119.9,CONCLUIDO
+P00261,2025-12-23 14:00,C0154,Rio de Janeiro,Livros,HQ,2,39.9,Concluído
+P00693,10/11/2025 08:00,C0274,Salvador,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00755,06/09/2025 16:00,C0063,Belo Horizonte,Moda,Jaqueta,1,249.9,cancelado
+P00936,24/12/2025 09:00,C0372,Belo Horizonte,Eletrônicos,Carregador Turbo,1,89.9,Concluído
+P00589,2025-01-26 13:00,C0368,São Paulo,Esportes,Halteres 5kg,3,149.9,concluido
+P00139,21/08/2025 16:00,C0051,Salvador,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00985,30/04/2025 16:00,C0283,Salvador,Casa,Aspirador,2,459.0,Concluído
+P00142,2025-02-17 14:00,C0379,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00579,22/01/2025 17:00,C0244,Porto Alegre,Casa,Cafeteira,1,279.0,cancelado
+P00426,10/07/2025 12:00,C0238,Recife,Livros,HQ,1,39.9,Cancelado
+P00412,2025-01-17 15:00,C0185,Porto Alegre,Eletrônicos,Smartwatch,1,549.0,cancelado
+P00140,09/08/2025 15:00,C0212,Rio de Janeiro,Esportes,Tapete de Yoga,1,99.9,Concluído
+P00705,25/08/2025 20:00,C0124,Salvador,Esportes,Bola de Futebol,1,119.9,concluido
+P00895,15/10/2025 08:00,C0086,Curitiba,Eletrônicos,Fone Bluetooth,3,189.9,pendente
+P00225,17/01/2025 17:00,C0057,São Paulo,Casa,Jogo de Panelas,1,399.9,Concluído
+P00440,25/05/2025 09:00,C0255,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00275,09/01/2025 16:00,C0346,Rio de Janeiro,Moda,Mochila,3,179.9,concluido
+P00307,06/04/2025 18:00,C0203,São Paulo,Livros,Livro Técnico,2,119.9,concluido
+P00425,2025-12-15 22:00,C0046,São Paulo,Moda,Tênis Casual,1,299.9,Cancelado
+P00359,2025-12-25 22:00,C0044,Curitiba,Esportes,Bola de Futebol,1,119.9,CONCLUIDO
+P00775,03/02/2025 22:00,C0193,São Paulo,Esportes,Halteres 5kg,1,149.9,pendente
+P00543,2025-11-14 13:00,C0295,Fortaleza,Livros,HQ,1,39.9,Pendente
+P00839,2025-05-21 21:00,C0252,Belo Horizonte,Livros,Romance,1,49.9,Cancelado
+P00890,2025-11-07 15:00,C0213,Brasília,Casa,Jogo de Panelas,1,399.9,concluido
+P00708,2025-11-03 18:00,C0062,São Paulo,Esportes,Tapete de Yoga,2,99.9,concluido
+P00799,2025-03-01 14:00,C0308,Salvador,Moda,Jaqueta,2,249.9,Cancelado
+P00866,2025-02-17 14:00,C0123,Campinas,Esportes,Bola de Futebol,3,119.9,concluido
+P00611,14/08/2025 08:00,C0120,São Paulo,Livros,Livro Técnico,1,119.9,cancelado
+P00773,21/04/2025 19:00,C0380,Campinas,Esportes,Garrafa Térmica,2,79.9,concluido
+P00524,2025-11-30 17:00,C0275,Rio de Janeiro,Casa,Aspirador,1,459.0,concluido
+P00733,18/11/2025 21:00,C0179,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,concluido
+P00744,2025-04-21 17:00,C0237,São Paulo,Esportes,Bola de Futebol,2,119.9, concluído 
+P00674,2025-08-21 15:00,C0244,São Paulo,Moda,Mochila,1,179.9,Cancelado
+P01117,2025-08-07 15:00,C0219,Curitiba,Casa,Luminária,1,129.9,concluido
+P00332,05/01/2025 08:00,C0062,Campinas,Casa,Aspirador,1,459.0,concluido
+P00040,08/02/2025 22:00,C0077,Belo Horizonte,Eletrônicos,Fone Bluetooth,2,189.9,CONCLUIDO
+P00031,01/11/2025 09:00,C0121,Rio de Janeiro,Casa,Cafeteira,3,279.0,Concluído
+P00243,01/12/2025 13:00,C0032,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,concluido
+P01110,14/09/2025 19:00,C0200,São Paulo,Moda,Jaqueta,4,249.9,cancelado
+P00137,25/07/2025 14:00,C0252,Porto Alegre,Eletrônicos,Carregador Turbo,1,89.9,CANCELADO
+P00311,2025-11-11 17:00,C0069,Rio de Janeiro,Casa,Luminária,1,129.9,concluido
+P01031,2025-07-27 22:00,C0203,Campinas,Moda,Jaqueta,1,249.9,Concluído
+P00454,2025-06-14 11:00,C0143,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,CONCLUIDO
+P01091,08/11/2025 09:00,C0088,Rio de Janeiro,Esportes,Halteres 5kg,2,149.9,concluido
+P00004,2025-04-21 20:00,C0048,Rio de Janeiro,Moda,Tênis Casual,1,299.9,concluido
+P00112,16/02/2025 14:00,C0325,Porto Alegre,Moda,Tênis Casual,1,299.9,concluido
+P01036,2025-03-01 20:00,C0365,Brasília,Casa,Cafeteira,1,279.0,CONCLUIDO
+P01067,25/05/2025 19:00,C0359,Recife,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00439,05/12/2025 09:00,C0139,Curitiba,Moda,Jaqueta,2,249.9,Concluído
+P00874,2025-05-11 17:00,C0258,São Paulo,Moda,Mochila,2,179.9,Concluído
+P00789,2025-03-02 11:00,C0356,São Paulo,Moda,Camiseta,1,59.9,concluido
+P00592,2025-02-21 19:00,C0198,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00315,2025-12-30 21:00,C0086,São Paulo,Livros,Box Coleção,1,189.9,cancelado
+P00678,30/03/2025 18:00,C0379,Brasília,Moda,Tênis Casual,1,299.9,Concluído
+P00320,2025-10-29 19:00,C0364,Curitiba,Casa,Jogo de Panelas,1,399.9,CONCLUIDO
+P00414,26/06/2025 10:00,C0133,Salvador,Livros,HQ,2,39.9,concluido
+P00725,09/11/2025 10:00,C0033,Recife,Eletrônicos,Carregador Turbo,1,89.9,Concluído
+P00006,2025-12-27 09:00,C0117,Salvador,Moda,Tênis Casual,4,299.9,Cancelado
+P00101,2025-12-30 10:00,C0008,Belo Horizonte,Esportes,Tapete de Yoga,1,99.9,Pendente
+P00677,2025-02-03 13:00,C0356,Curitiba,Livros,Box Coleção,2,189.9,Concluído
+P00539,2025-05-28 09:00,C0176,São Paulo,Moda,Tênis Casual,3,299.9,Concluído
+P00544,23/07/2025 11:00,C0066,São Paulo,Esportes,Halteres 5kg,2,149.9,Concluído
+P00862,2025-06-18 08:00,C0349,São Paulo,Livros,Romance,1,49.9,pendente
+P00869,2025-08-17 22:00,C0138,Curitiba,Casa,Aspirador,1,459.0,cancelado
+P00728,2025-06-21 09:00,C0073,Salvador,Esportes,Tapete de Yoga,1,99.9,concluido
+P00528,2025-07-19 18:00,C0047,Recife,Eletrônicos,Smartwatch,1,549.0,CONCLUIDO
+P00228,07/10/2025 13:00,C0370,Porto Alegre,Esportes,Halteres 5kg,2,149.9,concluido
+P00729,05/05/2025 22:00,C0069,São Paulo,Casa,Aspirador,2,459.0,CONCLUIDO
+P01102,2025-05-16 11:00,C0324,Curitiba,Livros,HQ,1,39.9,concluido
+P00678,30/03/2025 18:00,C0379,Brasília,Moda,Tênis Casual,1,299.9,Concluído
+P00424,29/03/2025 21:00,C0286,São Paulo,Moda,Mochila,1,179.9,concluido
+P00067,10/01/2025 19:00,C0180,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,pendente
+P00068,07/05/2025 11:00,C0319,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P00585,2025-04-05 22:00,C0187,Salvador,Esportes,Bola de Futebol,1,119.9, concluído 
+P00212,2025-06-13 11:00,C0137,Rio de Janeiro,Moda,Camiseta,1,59.9,concluido
+P00013,18/11/2025 10:00,C0217,Curitiba,Eletrônicos,Smartwatch,1,549.0,CONCLUIDO
+P00905,2025-06-04 09:00,C0172,Rio de Janeiro,Livros,Livro Técnico,2,119.9,Cancelado
+P00925,13/02/2025 20:00,C0165,Rio de Janeiro,Esportes,Bola de Futebol,1,119.9,Cancelado
+P00300,27/03/2025 18:00,C0289,Campinas,Casa,Luminária,2,129.9,concluido
+P00465,03/12/2025 17:00,C0165,Belo Horizonte,Eletrônicos,Carregador Turbo,1,89.9,Pendente
+P01132,29/11/2025 13:00,C0189,Rio de Janeiro,Eletrônicos,Fone Bluetooth,3,189.9,CANCELADO
+P01109,2025-12-07 12:00,C0251,Belo Horizonte,Casa,Aspirador,2,459.0, concluído 
+P00794,24/03/2025 21:00,C0374,Curitiba,Moda,Mochila,1,179.9,concluido
+P00630,2025-01-08 22:00,C0212,São Paulo,Eletrônicos,Carregador Turbo,2,89.9,concluido
+P01172,24/03/2025 10:00,C0041,Fortaleza,Eletrônicos,Caixa de Som,1,329.9, concluído 
+P00859,2025-09-11 08:00,C0364,Curitiba,Livros,Romance,1,49.9,concluido
+P00851,2025-06-15 19:00,C0109,Porto Alegre,Livros,Livro Técnico,2,119.9, concluído 
+P00736,2025-12-10 22:00,C0331,Rio de Janeiro,Casa,Jogo de Panelas,1,399.9,concluido
+P01154,16/07/2025 09:00,C0216,Belo Horizonte,Esportes,Tapete de Yoga,2,99.9,cancelado
+P00739,2025-02-26 13:00,C0122,Salvador,Moda,Tênis Casual,3,299.9,concluido
+P00574,2025-10-06 15:00,C0129,Recife,Livros,Romance,2,49.9,concluido
+P00274,2025-12-04 15:00,C0273,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,Concluído
+P00757,11/02/2025 14:00,C0148,Brasília,Livros,Romance,1,49.9,concluido
+P00363,2025-06-07 15:00,C0062,São Paulo,Casa,Aspirador,2,459.0,concluido
+P00238,26/05/2025 15:00,C0279,Belo Horizonte,Eletrônicos,Caixa de Som,3,329.9,concluido
+P00550,16/03/2025 20:00,C0077,Belo Horizonte,Livros,Livro Técnico,1,119.9,Concluído
+P00003,23/04/2025 15:00,C0004,Salvador,Esportes,Bola de Futebol,1,119.9,Concluído
+P00007,23/05/2025 15:00,C0187,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,CONCLUIDO
+P00993,30/01/2025 13:00,C0088,Rio de Janeiro,Eletrônicos,Carregador Turbo,3,89.9,concluido
+P00312,2025-09-19 14:00,C0071,Curitiba,Moda,Tênis Casual,1,299.9,Concluído
+P01062,2025-12-15 15:00,C0146,São Paulo,Casa,Aspirador,2,459.0,cancelado
+P00448,09/03/2025 19:00,C0082,São Paulo,Casa,Cafeteira,3,279.0,Concluído
+P00712,2025-11-09 14:00,C0252,São Paulo,Livros,Livro Técnico,1,119.9,Concluído
+P01100,2025-07-07 21:00,C0181,Brasília,Casa,Cafeteira,1,279.0,concluido
+P00216,02/10/2025 08:00,C0221,São Paulo,Livros,HQ,1,39.9,concluido
+P01147,02/03/2025 13:00,C0044,Fortaleza,Esportes,Halteres 5kg,2,149.9,concluido
+P00028,2025-03-26 14:00,C0200,São Paulo,Livros,Romance,2,49.9,Concluído
+P01192,17/03/2025 15:00,C0059,Salvador,Casa,Aspirador,2,459.0,concluido
+P00410,2025-09-22 21:00,C0029,Belo Horizonte,Livros,Box Coleção,1,189.9,concluido
+P00584,2025-02-05 16:00,C0152,Recife,Moda,Tênis Casual,1,299.9,Concluído
+P01197,2025-08-08 13:00,C0305,São Paulo,Casa,Aspirador,1,459.0,concluido
+P00515,21/04/2025 15:00,C0242,Fortaleza,Moda,Camiseta,1,59.9,Cancelado
+P00514,03/04/2025 16:00,C0307,Campinas,Casa,Luminária,2,129.9,Cancelado
+P01138,19/10/2025 15:00,C0093,Curitiba,Casa,Jogo de Panelas,1,399.9,concluido
+P00568,10/02/2025 14:00,C0265,Salvador,Casa,Luminária,3,129.9,cancelado
+P00355,26/08/2025 13:00,C0253,Campinas,Esportes,Tapete de Yoga,2,99.9, concluído 
+P01084,2025-02-08 16:00,C0196,Curitiba,Casa,Aspirador,1,459.0,Concluído
+P01125,07/07/2025 15:00,C0061,Brasília,Esportes,Halteres 5kg,1,149.9,Concluído
+P00257,2025-01-23 14:00,C0277,São Paulo,Eletrônicos,Smartwatch,3,549.0,concluido
+P00292,2025-08-23 09:00,C0004,Brasília,Livros,Livro Técnico,1,119.9,CONCLUIDO
+P00026,25/08/2025 11:00,C0039,Rio de Janeiro,Casa,Luminária,3,129.9,Concluído
+P00337,08/05/2025 16:00,C0370,Curitiba,Moda,Camiseta,2,59.9, concluído 
+P00523,2025-09-24 08:00,C0106,Porto Alegre,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00048,2025-11-07 16:00,C0296,São Paulo,Moda,Jaqueta,1,249.9,Concluído
+P00319,15/05/2025 13:00,C0045,Rio de Janeiro,Eletrônicos,Carregador Turbo,4,89.9,cancelado
+P00107,30/04/2025 21:00,C0023,Rio de Janeiro,Casa,Aspirador,1,459.0,pendente
+P01041,11/07/2025 10:00,C0102,Belo Horizonte,Casa,Jogo de Panelas,1,399.9,concluido
+P00056,2025-02-24 20:00,C0091,Recife,Casa,Cafeteira,2,279.0,Concluído
+P00555,26/08/2025 18:00,C0086,Curitiba,Livros,HQ,3,39.9,Concluído
+P00214,2025-09-21 15:00,C0158,Belo Horizonte,Casa,Aspirador,1,459.0,concluido
+P00121,2025-02-16 22:00,C0213,São Paulo,Moda,Tênis Casual,1,299.9,Concluído
+P00598,2025-06-03 11:00,C0162,São Paulo,Moda,Camiseta,2,59.9, concluído 
+P00576,19/07/2025 18:00,C0166,São Paulo,Casa,Aspirador,2,459.0, concluído 
+P00553,2025-06-26 08:00,C0180,Fortaleza,Esportes,Halteres 5kg,4,149.9,concluido
+P00073,2025-08-04 21:00,C0222,Campinas,Moda,Camiseta,2,59.9,cancelado
+P00411,11/03/2025 20:00,C0292,São Paulo,Esportes,Bola de Futebol,1,119.9,Cancelado
+P01010,2025-05-03 11:00,C0216,São Paulo,Casa,Luminária,1,129.9,cancelado
+P01120,2025-06-05 09:00,C0007,Porto Alegre,Moda,Mochila,2,179.9,concluido
+P00536,03/10/2025 21:00,C0129,Porto Alegre,Esportes,Halteres 5kg,4,149.9,Concluído
+P00990,15/07/2025 11:00,C0033,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,concluido
+P00992,2025-01-14 10:00,C0198,São Paulo,Esportes,Bola de Futebol,1,119.9,CONCLUIDO
+P00837,2025-08-15 14:00,C0202,Brasília,Eletrônicos,Smartwatch,3,549.0,concluido
+P01028,2025-01-11 20:00,C0043,Salvador,Casa,Aspirador,3,459.0,CONCLUIDO
+P00597,2025-01-01 19:00,C0146,Curitiba,Livros,Box Coleção,1,189.9,Pendente
+P01054,2025-08-17 09:00,C0277,São Paulo,Livros,Livro Técnico,1,119.9,cancelado
+P00534,2025-06-27 21:00,C0311,Campinas,Esportes,Halteres 5kg,1,149.9,Concluído
+P00326,22/11/2025 18:00,C0033,Salvador,Eletrônicos,Carregador Turbo,1,89.9,Pendente
+P00760,2025-07-30 17:00,C0331,Salvador,Casa,Luminária,1,129.9,CONCLUIDO
+P00988,2025-04-26 14:00,C0207,Salvador,Moda,Mochila,2,179.9,concluido
+P00317,2025-10-21 09:00,C0279,Recife,Livros,Romance,1,49.9,cancelado
+P00843,2025-06-13 15:00,C0377,São Paulo,Casa,Aspirador,1,459.0,CONCLUIDO
+P00886,01/03/2025 15:00,C0331,Rio de Janeiro,Livros,Box Coleção,2,189.9,concluido
+P00561,2025-11-17 10:00,C0088,São Paulo,Moda,Jaqueta,2,249.9,Cancelado
+P00742,2025-05-24 10:00,C0239,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P01136,2025-06-16 12:00,C0323,Recife,Livros,Livro Técnico,2,119.9,concluido
+P00483,2025-02-28 14:00,C0371,São Paulo,Moda,Jaqueta,3,249.9,cancelado
+P00812,2025-05-26 13:00,C0303,São Paulo,Livros,HQ,2,39.9,concluido
+P00061,2025-08-01 08:00,C0216,Rio de Janeiro,Moda,Jaqueta,2,249.9,pendente
+P00434,11/08/2025 22:00,C0069,Rio de Janeiro,Livros,HQ,3,39.9,concluido
+P00766,2025-08-23 22:00,C0003,Campinas,Livros,Livro Técnico,1,119.9,Concluído
+P00093,2025-08-13 09:00,C0156,Porto Alegre,Esportes,Halteres 5kg,3,149.9,Concluído
+P00918,21/04/2025 10:00,C0251,São Paulo,Moda,Mochila,1,179.9,concluido
+P00635,2025-03-27 14:00,C0028,Porto Alegre,Moda,Jaqueta,3,249.9,Concluído
+P00352,2025-06-14 11:00,C0369,Rio de Janeiro,Livros,Livro Técnico,2,119.9,Concluído
+P00998,25/12/2025 21:00,C0153,Rio de Janeiro,Livros,HQ,2,39.9,Cancelado
+P00281,11/06/2025 08:00,C0301,São Paulo,Eletrônicos,Smartwatch,2,549.0,cancelado
+P00908,2025-11-18 16:00,C0025,Salvador,Moda,Mochila,3,179.9,Concluído
+P00599,2025-02-18 08:00,C0080,São Paulo,Moda,Tênis Casual,1,299.9,CONCLUIDO
+P00360,2025-10-31 17:00,C0340,Campinas,Livros,Romance,1,49.9,concluido
+P00479,2025-10-21 16:00,C0363,Rio de Janeiro,Moda,Jaqueta,1,249.9,concluido
+P00582,09/04/2025 08:00,C0184,Porto Alegre,Moda,Jaqueta,1,249.9,concluido
+P00891,10/01/2025 13:00,C0183,Porto Alegre,Esportes,Garrafa Térmica,1,79.9,Cancelado
+P00559,2025-07-23 09:00,C0243,Belo Horizonte,Casa,Jogo de Panelas,1,399.9,concluido
+P00527,2025-04-20 16:00,C0174,Recife,Casa,Cafeteira,2,279.0, concluído 
+P00345,06/05/2025 09:00,C0060,Rio de Janeiro,Casa,Cafeteira,2,279.0,concluido
+P00183,2025-05-04 17:00,C0341,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00868,08/06/2025 22:00,C0068,Rio de Janeiro,Livros,Box Coleção,1,189.9,concluido
+P00491,31/08/2025 10:00,C0070,Salvador,Livros,Romance,2,49.9,Cancelado
+P00111,12/06/2025 18:00,C0250,Fortaleza,Moda,Jaqueta,1,249.9,concluido
+P00371,2025-11-28 12:00,C0282,Belo Horizonte,Esportes,Tapete de Yoga,1,99.9,concluido
+P00459,2025-12-04 11:00,C0182,Recife,Eletrônicos,Fone Bluetooth,4,189.9,concluido
+P00240,2025-06-22 20:00,C0346,Salvador,Casa,Cafeteira,1,279.0,Cancelado
+P01200,08/12/2025 12:00,C0109,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00669,2025-01-26 10:00,C0346,São Paulo,Moda,Jaqueta,1,249.9,concluido
+P00629,2025-12-31 18:00,C0199,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,concluido
+P00205,2025-06-05 10:00,C0364,São Paulo,Eletrônicos,Smartwatch,3,549.0,Concluído
+P00683,26/10/2025 08:00,C0262,Rio de Janeiro,Moda,Camiseta,1,59.9,concluido
+P01112,2025-08-11 15:00,C0249,São Paulo,Esportes,Garrafa Térmica,1,79.9,CONCLUIDO
+P00262,29/12/2025 10:00,C0030,Curitiba,Casa,Luminária,4,129.9,Concluído
+P00529,2025-05-15 11:00,C0312,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,Pendente
+P00722,02/03/2025 11:00,C0342,Belo Horizonte,Eletrônicos,Carregador Turbo,3,89.9,Cancelado
+P00530,2025-12-31 17:00,C0090,Curitiba,Esportes,Halteres 5kg,1,149.9,concluido
+P00340,09/03/2025 14:00,C0292,Rio de Janeiro,Moda,Mochila,1,179.9,concluido
+P00709,2025-02-26 19:00,C0151,Belo Horizonte,Esportes,Tapete de Yoga,3,99.9,CONCLUIDO
+P00586,08/04/2025 16:00,C0283,São Paulo,Esportes,Bola de Futebol,1,119.9,Concluído
+P00772,2025-07-09 14:00,C0146,Rio de Janeiro,Casa,Aspirador,1,459.0,Concluído
+P00184,2025-07-19 21:00,C0326,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9, concluído 
+P00138,2025-02-03 10:00,C0325,Curitiba,Moda,Tênis Casual,2,299.9,concluido
+P01195,2025-07-06 08:00,C0158,Belo Horizonte,Eletrônicos,Caixa de Som,3,329.9, concluído 
+P00975,2025-09-13 16:00,C0165,Porto Alegre,Livros,HQ,1,39.9,Concluído
+P00672,17/02/2025 21:00,C0358,Belo Horizonte,Esportes,Tapete de Yoga,1,99.9, concluído 
+P00081,2025-06-06 12:00,C0370,São Paulo,Livros,HQ,1,39.9,Concluído
+P00533,28/10/2025 11:00,C0378,Porto Alegre,Livros,Box Coleção,3,189.9,Concluído
+P00846,15/05/2025 19:00,C0026,Rio de Janeiro,Livros,Livro Técnico,1,119.9,concluido
+P00810,2025-09-09 14:00,C0367,Rio de Janeiro,Moda,Tênis Casual,2,299.9,Concluído
+P00030,27/10/2025 15:00,C0272,São Paulo,Eletrônicos,Fone Bluetooth,4,189.9,concluido
+P01071,02/03/2025 16:00,C0304,Rio de Janeiro,Casa,Cafeteira,1,279.0, concluído 
+P00472,2025-07-03 21:00,C0316,Fortaleza,Esportes,Garrafa Térmica,2,79.9,Cancelado
+P00970,2025-04-18 12:00,C0190,Recife,Eletrônicos,Caixa de Som,2,329.9,pendente
+P00166,18/06/2025 09:00,C0198,São Paulo,Moda,Camiseta,2,59.9,CONCLUIDO
+P00249,2025-03-09 16:00,C0289,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,cancelado
+P00308,19/07/2025 08:00,C0106,São Paulo,Esportes,Bola de Futebol,2,119.9,cancelado
+P00482,2025-12-09 13:00,C0329,Curitiba,Eletrônicos,Fone Bluetooth,2,189.9,pendente
+P00813,2025-11-17 13:00,C0220,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,concluido
+P00615,2025-05-11 10:00,C0103,Salvador,Esportes,Garrafa Térmica,2,79.9,concluido
+P00347,10/07/2025 10:00,C0138,Salvador,Moda,Tênis Casual,1,299.9,CANCELADO
+P00335,2025-11-18 19:00,C0211,Curitiba,Moda,Tênis Casual,1,299.9,concluido
+P00286,2025-05-18 10:00,C0325,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P01042,2025-04-06 11:00,C0094,Recife,Esportes,Tapete de Yoga,1,99.9,Pendente
+P00098,2025-08-21 09:00,C0166,São Paulo,Esportes,Garrafa Térmica,2,79.9,Cancelado
+P01152,2025-06-30 13:00,C0247,Porto Alegre,Casa,Aspirador,1,459.0,cancelado
+P01070,12/07/2025 14:00,C0087,Brasília,Eletrônicos,Smartwatch,1,549.0,Pendente
+P00977,2025-07-22 11:00,C0194,Curitiba,Livros,Livro Técnico,3,119.9,concluido
+P00637,2025-08-19 08:00,C0303,Fortaleza,Livros,HQ,3,39.9,CANCELADO
+P00723,24/10/2025 11:00,C0019,Salvador,Esportes,Tapete de Yoga,1,99.9,concluido
+P00650,05/09/2025 19:00,C0362,São Paulo,Esportes,Garrafa Térmica,2,79.9,concluido
+P00045,06/06/2025 21:00,C0117,São Paulo,Livros,HQ,2,39.9,concluido
+P00610,26/06/2025 17:00,C0157,São Paulo,Casa,Luminária,1,129.9,cancelado
+P00731,22/12/2025 20:00,C0244,Porto Alegre,Moda,Jaqueta,1,249.9,CONCLUIDO
+P00066,22/06/2025 20:00,C0143,Salvador,Livros,HQ,2,39.9,concluido
+P00778,15/05/2025 12:00,C0326,Belo Horizonte,Eletrônicos,Smartwatch,2,549.0,CANCELADO
+P00924,03/03/2025 18:00,C0093,Campinas,Esportes,Garrafa Térmica,1,79.9,concluido
+P00603,03/03/2025 21:00,C0335,Recife,Livros,Box Coleção,3,189.9,CONCLUIDO
+P01118,2025-12-31 14:00,C0025,São Paulo,Moda,Mochila,1,179.9,CONCLUIDO
+P00303,2025-02-23 12:00,C0044,São Paulo,Eletrônicos,Carregador Turbo,3,89.9,concluido
+P00997,2025-10-19 22:00,C0237,Curitiba,Casa,Luminária,2,129.9,concluido
+P00389,2025-02-21 21:00,C0296,Porto Alegre,Esportes,Bola de Futebol,2,119.9,concluido
+P00236,01/10/2025 19:00,C0020,Brasília,Eletrônicos,Smartwatch,1,549.0,CANCELADO
+P00865,2025-04-19 21:00,C0330,São Paulo,Esportes,Tapete de Yoga,2,99.9, concluído 
+P00756,14/11/2025 13:00,C0355,Recife,Moda,Jaqueta,3,249.9,concluido
+P00306,22/09/2025 10:00,C0170,Belo Horizonte,Casa,Jogo de Panelas,4,399.9,concluido
+P00821,2025-09-16 20:00,C0340,Belo Horizonte,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00981,2025-05-22 22:00,C0061,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00250,2025-05-11 21:00,C0112,Curitiba,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00808,05/10/2025 13:00,C0277,Belo Horizonte,Livros,HQ,4,39.9,concluido
+P00072,2025-10-17 20:00,C0273,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00095,2025-12-11 21:00,C0021,Salvador,Casa,Cafeteira,1,279.0,Concluído
+P01008,2025-08-15 19:00,C0326,Recife,Eletrônicos,Smartwatch,2,549.0, concluído 
+P00034,23/08/2025 17:00,C0052,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00903,2025-06-10 22:00,C0144,Fortaleza,Esportes,Halteres 5kg,2,149.9,concluido
+P00449,2025-04-03 17:00,C0184,Curitiba,Esportes,Bola de Futebol,3,119.9,Cancelado
+P00446,2025-08-13 17:00,C0376,São Paulo,Moda,Mochila,2,179.9,concluido
+P00880,2025-09-04 18:00,C0124,Rio de Janeiro,Eletrônicos,Smartwatch,2,549.0,cancelado
+P00621,2025-04-26 10:00,C0202,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00724,05/05/2025 19:00,C0008,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00078,2025-09-22 11:00,C0369,Rio de Janeiro,Moda,Camiseta,1,59.9,concluido
+P00085,24/06/2025 10:00,C0130,Brasília,Livros,Box Coleção,1,189.9,cancelado
+P00573,2025-12-23 20:00,C0042,Recife,Moda,Jaqueta,4,249.9,concluido
+P00083,2025-06-01 11:00,C0155,São Paulo,Eletrônicos,Smartwatch,1,549.0,concluido
+P00458,19/06/2025 16:00,C0308,Belo Horizonte,Casa,Aspirador,2,459.0, concluído 
+P00915,2025-12-22 11:00,C0017,Salvador,Esportes,Garrafa Térmica,3,79.9,concluido
+P00437,01/11/2025 08:00,C0335,Recife,Esportes,Garrafa Térmica,1,79.9,concluido
+P01043,17/11/2025 22:00,C0326,São Paulo,Livros,Box Coleção,1,189.9,concluido
+P00953,2025-11-04 17:00,C0049,Curitiba,Casa,Cafeteira,1,279.0,concluido
+P00405,27/05/2025 21:00,C0177,Fortaleza,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P01079,21/01/2025 10:00,C0335,São Paulo,Moda,Camiseta,1,59.9,Cancelado
+P01126,2025-03-27 17:00,C0067,São Paulo,Esportes,Garrafa Térmica,4,79.9,concluido
+P00994,2025-10-02 14:00,C0036,Rio de Janeiro,Eletrônicos,Smartwatch,3,549.0,concluido
+P00105,02/06/2025 21:00,C0338,Belo Horizonte,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00571,2025-10-01 08:00,C0053,São Paulo,Casa,Cafeteira,1,279.0,Concluído
+P00968,2025-05-26 10:00,C0135,Porto Alegre,Casa,Jogo de Panelas,1,399.9,Concluído
+P00063,2025-09-07 11:00,C0249,São Paulo,Livros,Livro Técnico,1,119.9,CONCLUIDO
+P00282,2025-03-25 17:00,C0200,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00702,14/07/2025 18:00,C0243,São Paulo,Esportes,Tapete de Yoga,1,99.9,Concluído
+P00239,20/05/2025 11:00,C0170,São Paulo,Esportes,Bola de Futebol,1,119.9,concluido
+P00224,2025-01-27 17:00,C0269,Curitiba,Esportes,Tapete de Yoga,2,99.9,Cancelado
+P00146,08/11/2025 22:00,C0356,São Paulo,Esportes,Garrafa Térmica,1,79.9, concluído 
+P01153,2025-12-01 22:00,C0215,Belo Horizonte,Moda,Tênis Casual,1,299.9,Concluído
+P00374,2025-06-13 17:00,C0144,São Paulo,Casa,Cafeteira,4,279.0,Concluído
+P00119,27/05/2025 20:00,C0311,Recife,Esportes,Bola de Futebol,1,119.9,concluido
+P00858,2025-04-07 10:00,C0094,São Paulo,Livros,Romance,1,49.9, concluído 
+P00251,2025-02-05 22:00,C0147,Rio de Janeiro,Eletrônicos,Fone Bluetooth,2,189.9,cancelado
+P01191,15/06/2025 18:00,C0376,Salvador,Esportes,Tapete de Yoga,2,99.9,concluido
+P00010,19/04/2025 22:00,C0368,Rio de Janeiro,Moda,Camiseta,2,59.9,concluido
+P00450,07/09/2025 09:00,C0226,São Paulo,Casa,Aspirador,1,459.0,concluido
+P00935,27/10/2025 21:00,C0024,São Paulo,Moda,Tênis Casual,1,299.9,concluido
+P00390,2025-05-31 08:00,C0054,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00717,25/07/2025 08:00,C0332,São Paulo,Moda,Mochila,1,179.9,Pendente
+P00964,2025-11-12 12:00,C0084,São Paulo,Moda,Mochila,3,179.9,pendente
+P00558,12/01/2025 10:00,C0339,São Paulo,Casa,Jogo de Panelas,2,399.9, concluído 
+P00461,2025-05-11 17:00,C0062,Brasília,Livros,Romance,1,49.9,Concluído
+P01139,2025-12-18 17:00,C0074,São Paulo,Casa,Aspirador,1,459.0,pendente
+P00145,2025-10-12 13:00,C0143,Curitiba,Eletrônicos,Caixa de Som,2,329.9,Cancelado
+P00502,2025-02-08 22:00,C0260,Curitiba,Moda,Camiseta,2,59.9,Concluído
+P01142,05/10/2025 19:00,C0363,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,cancelado
+P00540,2025-10-21 12:00,C0350,Brasília,Moda,Tênis Casual,1,299.9, concluído 
+P00178,2025-04-25 08:00,C0051,Recife,Eletrônicos,Caixa de Som,2,329.9,cancelado
+P01193,2025-03-06 18:00,C0297,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,Pendente
+P01075,21/05/2025 19:00,C0304,São Paulo,Esportes,Bola de Futebol,1,119.9,CONCLUIDO
+P00619,2025-06-20 15:00,C0081,São Paulo,Esportes,Halteres 5kg,2,149.9,concluido
+P00391,23/06/2025 17:00,C0248,Porto Alegre,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P00008,2025-10-01 19:00,C0237,Rio de Janeiro,Eletrônicos,Smartwatch,4,549.0,CONCLUIDO
+P00591,12/11/2025 12:00,C0376,São Paulo,Moda,Camiseta,1,59.9,pendente
+P00902,20/11/2025 19:00,C0267,Campinas,Casa,Cafeteira,1,279.0,CANCELADO
+P00358,09/09/2025 08:00,C0073,Porto Alegre,Casa,Aspirador,1,459.0,pendente
+P00330,2025-12-02 13:00,C0191,Porto Alegre,Moda,Camiseta,2,59.9,concluido
+P00050,17/09/2025 12:00,C0168,Rio de Janeiro,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00888,2025-03-09 22:00,C0365,Rio de Janeiro,Esportes,Bola de Futebol,1,119.9,pendente
+P00259,2025-06-04 22:00,C0339,Belo Horizonte,Moda,Tênis Casual,1,299.9,concluido
+P01053,07/03/2025 15:00,C0155,Recife,Casa,Cafeteira,4,279.0,Pendente
+P00954,13/07/2025 13:00,C0356,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,pendente
+P00826,12/05/2025 18:00,C0208,São Paulo,Moda,Tênis Casual,1,299.9,concluido
+P00847,2025-03-29 17:00,C0368,Belo Horizonte,Eletrônicos,Caixa de Som,2,329.9,pendente
+P00887,2025-08-29 13:00,C0260,São Paulo,Moda,Tênis Casual,3,299.9,concluido
+P00526,28/12/2025 14:00,C0338,São Paulo,Moda,Mochila,1,179.9,cancelado
+P00870,2025-08-11 18:00,C0021,Belo Horizonte,Moda,Tênis Casual,4,299.9,CONCLUIDO
+P01143,2025-06-07 13:00,C0125,São Paulo,Livros,Livro Técnico,2,119.9,CONCLUIDO
+P00889,2025-03-24 17:00,C0354,Salvador,Moda,Jaqueta,2,249.9,concluido
+P01175,2025-11-09 17:00,C0079,Curitiba,Casa,Jogo de Panelas,4,399.9,concluido
+P00441,2025-07-03 19:00,C0083,São Paulo,Esportes,Tapete de Yoga,1,99.9,concluido
+P00532,2025-05-03 18:00,C0081,São Paulo,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00227,15/10/2025 13:00,C0245,Belo Horizonte,Casa,Jogo de Panelas,1,399.9,concluido
+P00229,07/05/2025 12:00,C0116,Brasília,Livros,Livro Técnico,4,119.9,cancelado
+P01074,2025-02-12 09:00,C0343,Fortaleza,Eletrônicos,Fone Bluetooth,1,189.9,CONCLUIDO
+P00213,08/05/2025 21:00,C0168,Brasília,Livros,Box Coleção,2,189.9,concluido
+P00080,31/08/2025 16:00,C0218,Campinas,Esportes,Halteres 5kg,1,149.9,concluido
+P00149,2025-01-27 10:00,C0317,São Paulo,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00627,05/04/2025 08:00,C0314,Curitiba,Eletrônicos,Smartwatch,2,549.0,CONCLUIDO
+P01188,26/09/2025 11:00,C0133,São Paulo,Livros,Box Coleção,1,189.9,CANCELADO
+P00625,05/04/2025 13:00,C0075,Porto Alegre,Eletrônicos,Fone Bluetooth,2,189.9,CANCELADO
+P00134,2025-03-09 08:00,C0122,Curitiba,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P01068,2025-12-30 12:00,C0084,Curitiba,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00409,14/06/2025 12:00,C0310,Curitiba,Moda,Jaqueta,1,249.9,concluido
+P00714,12/09/2025 10:00,C0001,Brasília,Livros,Romance,2,49.9,concluido
+P00508,15/05/2025 17:00,C0090,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00939,2025-12-11 10:00,C0357,Porto Alegre,Eletrônicos,Fone Bluetooth,2,189.9,Concluído
+P00505,2025-09-21 10:00,C0092,Curitiba,Esportes,Tapete de Yoga,1,99.9,Cancelado
+P00716,02/01/2025 14:00,C0247,São Paulo,Eletrônicos,Smartwatch,1,549.0,Pendente
+P00348,2025-05-20 16:00,C0365,Campinas,Moda,Jaqueta,2,249.9,Concluído
+P00387,2025-08-17 08:00,C0128,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,cancelado
+P00001,2025-05-21 11:00,C0378,São Paulo,Eletrônicos,Fone Bluetooth,2,189.9,Concluído
+P00361,25/12/2025 21:00,C0163,Rio de Janeiro,Moda,Jaqueta,1,249.9,pendente
+P01168,2025-05-04 12:00,C0292,Curitiba,Casa,Cafeteira,1,279.0,cancelado
+P00476,18/08/2025 10:00,C0039,São Paulo,Casa,Luminária,1,129.9,Concluído
+P00900,2025-01-16 15:00,C0006,Porto Alegre,Livros,HQ,1,39.9,concluido
+P00824,2025-09-25 11:00,C0076,São Paulo,Livros,Romance,2,49.9,cancelado
+P00173,2025-10-01 11:00,C0241,Fortaleza,Livros,Livro Técnico,1,119.9,CONCLUIDO
+P00451,2025-12-09 21:00,C0268,Porto Alegre,Esportes,Tapete de Yoga,2,99.9,Concluído
+P00126,28/11/2025 09:00,C0238,Fortaleza,Moda,Tênis Casual,1,299.9,Concluído
+P00679,2025-06-16 16:00,C0228,São Paulo,Esportes,Bola de Futebol,4,119.9,concluido
+P00531,10/04/2025 08:00,C0262,Belo Horizonte,Esportes,Halteres 5kg,1,149.9,concluido
+P00091,18/12/2025 11:00,C0321,Curitiba,Livros,Romance,2,49.9,concluido
+P01196,2025-07-30 13:00,C0278,Rio de Janeiro,Livros,Box Coleção,4,189.9,concluido
+P00182,2025-11-02 16:00,C0264,Curitiba,Eletrônicos,Carregador Turbo,2,89.9,concluido
+P00814,2025-05-01 18:00,C0044,Brasília,Casa,Jogo de Panelas,1,399.9,concluido
+P00415,25/03/2025 21:00,C0110,Recife,Livros,Romance,2,49.9,CONCLUIDO
+P00252,15/07/2025 15:00,C0194,Rio de Janeiro,Livros,HQ,2,39.9,CONCLUIDO
+P00070,09/06/2025 09:00,C0160,Curitiba,Eletrônicos,Smartwatch,3,549.0,concluido
+P00132,2025-10-17 11:00,C0284,São Paulo,Casa,Jogo de Panelas,1,399.9,Cancelado
+P00301,2025-02-24 08:00,C0114,Belo Horizonte,Moda,Jaqueta,1,249.9,CONCLUIDO
+P01093,2025-10-18 19:00,C0372,Curitiba,Casa,Aspirador,1,459.0,cancelado
+P00327,18/05/2025 13:00,C0173,Belo Horizonte,Casa,Aspirador,1,459.0,Cancelado
+P00412,2025-01-17 15:00,C0185,Porto Alegre,Eletrônicos,Smartwatch,1,549.0,cancelado
+P00500,2025-12-14 19:00,C0246,Belo Horizonte,Moda,Tênis Casual,1,299.9,concluido
+P01016,09/05/2025 09:00,C0324,Porto Alegre,Esportes,Tapete de Yoga,2,99.9,Pendente
+P00983,2025-01-05 20:00,C0178,Salvador,Casa,Luminária,1,129.9,Concluído
+P00496,2025-11-27 16:00,C0344,São Paulo,Esportes,Bola de Futebol,1,119.9, concluído 
+P01151,2025-02-27 17:00,C0373,São Paulo,Livros,Romance,1,49.9,Pendente
+P00339,2025-07-17 09:00,C0327,Curitiba,Casa,Aspirador,1,459.0,Pendente
+P00422,2025-01-14 18:00,C0152,São Paulo,Moda,Tênis Casual,1,299.9,concluido
+P00165,06/07/2025 13:00,C0199,Rio de Janeiro,Esportes,Tapete de Yoga,1,99.9,CONCLUIDO
+P00029,2025-03-21 11:00,C0030,Curitiba,Livros,Box Coleção,1,189.9, concluído 
+P00517,2025-11-02 17:00,C0194,Rio de Janeiro,Moda,Jaqueta,1,249.9,concluido
+P00194,15/03/2025 21:00,C0225,São Paulo,Casa,Cafeteira,1,279.0,cancelado
+P00673,2025-04-29 11:00,C0316,São Paulo,Livros,Box Coleção,1,189.9,concluido
+P00833,2025-02-24 10:00,C0141,Rio de Janeiro,Casa,Jogo de Panelas,1,399.9,CONCLUIDO
+P00170,09/04/2025 11:00,C0080,São Paulo,Moda,Jaqueta,2,249.9,concluido
+P00753,2025-03-12 13:00,C0059,Curitiba,Eletrônicos,Smartwatch,2,549.0,cancelado
+P00653,2025-07-31 08:00,C0287,Recife,Casa,Aspirador,1,459.0,CONCLUIDO
+P00174,2025-08-25 20:00,C0196,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,concluido
+P00519,17/02/2025 15:00,C0309,Belo Horizonte,Esportes,Garrafa Térmica,1,79.9,pendente
+P00984,30/08/2025 18:00,C0077,Fortaleza,Esportes,Garrafa Térmica,1,79.9, concluído 
+P00950,2025-04-26 19:00,C0039,Brasília,Esportes,Garrafa Térmica,1,79.9,concluido
+P00492,02/06/2025 18:00,C0374,Curitiba,Moda,Tênis Casual,4,299.9,concluido
+P00074,01/04/2025 19:00,C0334,São Paulo,Casa,Aspirador,2,459.0,Concluído
+P01035,06/11/2025 15:00,C0076,São Paulo,Casa,Luminária,2,129.9,pendente
+P00588,2025-09-06 11:00,C0293,Curitiba,Casa,Cafeteira,1,279.0,Concluído
+P00658,17/04/2025 17:00,C0182,São Paulo,Esportes,Garrafa Térmica,1,79.9,Cancelado
+P00235,30/11/2025 11:00,C0148,Rio de Janeiro,Livros,Box Coleção,2,189.9,pendente
+P00215,2025-04-21 17:00,C0026,São Paulo,Livros,Livro Técnico,1,119.9,Cancelado
+P01014,23/04/2025 09:00,C0143,Curitiba,Casa,Aspirador,1,459.0,concluido
+P00133,2025-11-02 08:00,C0075,Campinas,Moda,Tênis Casual,1,299.9,cancelado
+P00827,06/09/2025 16:00,C0217,Curitiba,Moda,Jaqueta,1,249.9,concluido
+P00779,09/09/2025 22:00,C0126,São Paulo,Livros,Livro Técnico,2,119.9,Concluído
+P01006,2025-03-29 21:00,C0052,São Paulo,Moda,Tênis Casual,1,299.9, concluído 
+P00186,2025-06-30 16:00,C0330,São Paulo,Casa,Cafeteira,2,279.0,Concluído
+P00042,14/10/2025 22:00,C0318,Salvador,Eletrônicos,Caixa de Som,3,329.9,concluido
+P00109,21/02/2025 21:00,C0052,Belo Horizonte,Esportes,Halteres 5kg,1,149.9, concluído 
+P00909,21/08/2025 13:00,C0298,Curitiba,Esportes,Garrafa Térmica,3,79.9,CONCLUIDO
+P00569,29/11/2025 19:00,C0138,Rio de Janeiro,Moda,Mochila,3,179.9,concluido
+P00763,29/12/2025 19:00,C0079,São Paulo,Casa,Jogo de Panelas,1,399.9,Pendente
+P01047,2025-07-04 18:00,C0313,São Paulo,Moda,Tênis Casual,1,299.9,concluido
+P01189,2025-06-02 10:00,C0215,Belo Horizonte,Livros,HQ,1,39.9,cancelado
+P00484,2025-09-07 08:00,C0334,São Paulo,Moda,Jaqueta,1,249.9,pendente
+P00469,30/12/2025 09:00,C0288,Belo Horizonte,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00025,23/06/2025 20:00,C0128,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00941,2025-12-23 08:00,C0190,Brasília,Livros,Livro Técnico,1,119.9,concluido
+P00721,01/10/2025 21:00,C0009,São Paulo,Moda,Jaqueta,1,249.9,cancelado
+P01007,2025-12-10 20:00,C0140,São Paulo,Casa,Cafeteira,1,279.0,concluido
+P00894,28/12/2025 08:00,C0225,Salvador,Esportes,Garrafa Térmica,4,79.9,cancelado
+P00367,2025-04-12 21:00,C0352,Curitiba,Casa,Jogo de Panelas,2,399.9,CONCLUIDO
+P00899,29/09/2025 14:00,C0071,Recife,Casa,Jogo de Panelas,1,399.9,Concluído
+P01150,18/03/2025 20:00,C0164,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,cancelado
+P00384,13/07/2025 12:00,C0151,São Paulo,Esportes,Tapete de Yoga,2,99.9,pendente
+P00455,2025-02-10 15:00,C0294,Rio de Janeiro,Livros,Livro Técnico,3,119.9,Concluído
+P00265,03/09/2025 11:00,C0171,Rio de Janeiro,Esportes,Tapete de Yoga,3,99.9,concluido
+P00809,2025-07-16 15:00,C0193,Rio de Janeiro,Livros,Romance,1,49.9,concluido
+P00233,05/05/2025 08:00,C0272,São Paulo,Eletrônicos,Smartwatch,1,549.0,concluido
+P00445,01/03/2025 09:00,C0024,São Paulo,Moda,Jaqueta,1,249.9,CONCLUIDO
+P00396,2025-12-05 12:00,C0279,Rio de Janeiro,Livros,Box Coleção,1,189.9,concluido
+P00912,2025-02-17 08:00,C0067,Belo Horizonte,Livros,Romance,1,49.9,concluido
+P00177,2025-06-28 22:00,C0028,Rio de Janeiro,Casa,Aspirador,1,459.0,concluido
+P00019,2025-03-07 18:00,C0282,São Paulo,Eletrônicos,Smartwatch,1,549.0,CONCLUIDO
+P01085,22/12/2025 10:00,C0037,Curitiba,Moda,Jaqueta,1,249.9,CONCLUIDO
+P01108,2025-04-08 12:00,C0203,Rio de Janeiro,Casa,Cafeteira,1,279.0,concluido
+P01121,29/10/2025 16:00,C0122,Porto Alegre,Moda,Mochila,1,179.9,concluido
+P00596,2025-10-16 16:00,C0282,Brasília,Esportes,Tapete de Yoga,1,99.9,Pendente
+P00062,02/09/2025 08:00,C0153,Salvador,Eletrônicos,Carregador Turbo,3,89.9,pendente
+P00273,2025-11-19 11:00,C0078,São Paulo,Livros,Livro Técnico,1,119.9,concluido
+P01160,2025-08-29 19:00,C0271,Porto Alegre,Casa,Jogo de Panelas,1,399.9,Concluído
+P00279,2025-11-27 20:00,C0049,Fortaleza,Livros,Box Coleção,3,189.9,concluido
+P00901,2025-07-25 20:00,C0032,Rio de Janeiro,Moda,Mochila,1,179.9,pendente
+P00695,2025-02-01 18:00,C0087,Curitiba,Moda,Mochila,2,179.9,concluido
+P00369,2025-01-22 15:00,C0294,Rio de Janeiro,Moda,Camiseta,2,59.9,Concluído
+P00949,2025-05-23 22:00,C0230,Rio de Janeiro,Casa,Cafeteira,1,279.0,concluido
+P00876,24/06/2025 22:00,C0096,São Paulo,Livros,HQ,1,39.9,Pendente
+P00920,12/03/2025 16:00,C0231,Porto Alegre,Esportes,Tapete de Yoga,1,99.9, concluído 
+P01059,2025-10-21 13:00,C0161,Brasília,Casa,Cafeteira,1,279.0,concluido
+P00852,2025-02-18 16:00,C0171,Brasília,Moda,Camiseta,1,59.9,concluido
+P00548,18/04/2025 14:00,C0191,Rio de Janeiro,Livros,Box Coleção,1,189.9,Concluído
+P00942,15/12/2025 22:00,C0099,São Paulo,Eletrônicos,Caixa de Som,2,329.9,concluido
+P00689,2025-08-21 16:00,C0231,Rio de Janeiro,Esportes,Tapete de Yoga,1,99.9,Concluído
+P00963,2025-02-05 13:00,C0244,Porto Alegre,Casa,Jogo de Panelas,4,399.9,CONCLUIDO
+P00457,2025-09-18 16:00,C0344,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,cancelado
+P00394,2025-07-04 08:00,C0151,Recife,Casa,Cafeteira,2,279.0,Concluído
+P00676,2025-06-04 16:00,C0303,Rio de Janeiro,Esportes,Garrafa Térmica,2,79.9,Concluído
+P00324,08/09/2025 10:00,C0138,Curitiba,Casa,Aspirador,1,459.0,concluido
+P00420,02/02/2025 13:00,C0328,Rio de Janeiro,Eletrônicos,Carregador Turbo,1,89.9,CONCLUIDO
+P00376,22/10/2025 21:00,C0199,Rio de Janeiro,Eletrônicos,Smartwatch,2,549.0,Cancelado
+P00413,2025-11-22 22:00,C0016,São Paulo,Esportes,Bola de Futebol,1,119.9,Concluído
+P00075,12/08/2025 21:00,C0138,Rio de Janeiro,Livros,Box Coleção,1,189.9,pendente
+P01156,28/06/2025 13:00,C0072,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,Cancelado
+P00923,09/04/2025 17:00,C0028,Brasília,Eletrônicos,Fone Bluetooth,1,189.9,cancelado
+P00501,31/03/2025 18:00,C0144,Recife,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00856,09/08/2025 12:00,C0135,Curitiba,Moda,Mochila,2,179.9,concluido
+P00617,14/07/2025 16:00,C0051,Fortaleza,Livros,Livro Técnico,1,119.9,CONCLUIDO
+P00115,2025-08-25 18:00,C0131,Porto Alegre,Casa,Jogo de Panelas,3,399.9,Concluído
+P00418,2025-08-24 12:00,C0155,Porto Alegre,Livros,HQ,2,39.9,concluido
+P00602,2025-10-23 14:00,C0029,Brasília,Moda,Camiseta,1,59.9,Cancelado
+P00605,11/12/2025 19:00,C0229,Salvador,Casa,Cafeteira,1,279.0,concluido
+P00090,19/08/2025 19:00,C0150,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00882,30/08/2025 08:00,C0300,São Paulo,Livros,Box Coleção,1,189.9,cancelado
+P01183,2025-02-25 09:00,C0056,Brasília,Esportes,Bola de Futebol,3,119.9,cancelado
+P00499,2025-03-28 08:00,C0114,Porto Alegre,Moda,Jaqueta,2,249.9,concluido
+P00938,2025-08-24 17:00,C0355,São Paulo,Moda,Tênis Casual,3,299.9,CONCLUIDO
+P00945,2025-02-03 17:00,C0034,São Paulo,Esportes,Tapete de Yoga,3,99.9,Cancelado
+P00943,2025-09-10 13:00,C0253,Fortaleza,Casa,Jogo de Panelas,2,399.9,concluido
+P00012,05/07/2025 11:00,C0071,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,concluido
+P00397,2025-01-23 12:00,C0135,São Paulo,Casa,Aspirador,1,459.0,concluido
+P00803,23/06/2025 11:00,C0207,São Paulo,Moda,Tênis Casual,2,299.9, concluído 
+P00556,2025-02-06 09:00,C0117,Rio de Janeiro,Esportes,Bola de Futebol,2,119.9, concluído 
+P00043,2025-07-31 08:00,C0171,Salvador,Casa,Jogo de Panelas,1,399.9,CONCLUIDO
+P00168,01/11/2025 19:00,C0159,Belo Horizonte,Livros,Livro Técnico,2,119.9,concluido
+P00417,25/04/2025 12:00,C0157,Porto Alegre,Esportes,Garrafa Térmica,2,79.9,concluido
+P00577,10/05/2025 15:00,C0102,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,CONCLUIDO
+P00268,29/08/2025 20:00,C0105,Rio de Janeiro,Livros,Romance,1,49.9,Concluído
+P00863,2025-03-20 08:00,C0363,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,pendente
+P00427,2025-08-30 22:00,C0062,Fortaleza,Esportes,Garrafa Térmica,1,79.9,concluido
+P00691,2025-12-27 13:00,C0247,Campinas,Eletrônicos,Carregador Turbo,1,89.9, concluído 
+P00545,2025-09-15 13:00,C0352,Salvador,Esportes,Garrafa Térmica,1,79.9,concluido
+P01157,2025-04-18 21:00,C0071,São Paulo,Livros,Livro Técnico,2,119.9,concluido
+P00675,2025-11-06 17:00,C0053,Rio de Janeiro,Moda,Mochila,2,179.9,concluido
+P00690,02/05/2025 19:00,C0211,Brasília,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P01089,20/02/2025 14:00,C0114,Rio de Janeiro,Moda,Camiseta,1,59.9,pendente
+P00821,2025-09-16 20:00,C0340,Belo Horizonte,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00160,2025-11-18 13:00,C0035,Belo Horizonte,Esportes,Halteres 5kg,2,149.9,cancelado
+P00946,09/04/2025 21:00,C0355,Porto Alegre,Esportes,Halteres 5kg,2,149.9, concluído 
+P00258,30/04/2025 21:00,C0295,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00906,20/04/2025 09:00,C0160,Belo Horizonte,Esportes,Halteres 5kg,2,149.9,concluido
+P00336,05/03/2025 17:00,C0180,Campinas,Eletrônicos,Smartwatch,1,549.0,concluido
+P00016,2025-09-17 22:00,C0321,São Paulo,Esportes,Tapete de Yoga,2,99.9,CONCLUIDO
+P00965,2025-01-02 18:00,C0118,Belo Horizonte,Livros,Livro Técnico,1,119.9,Concluído
+P00325,2025-09-21 19:00,C0189,Rio de Janeiro,Eletrônicos,Carregador Turbo,1,89.9,CONCLUIDO
+P00769,2025-08-17 13:00,C0029,Curitiba,Livros,Livro Técnico,1,119.9,Concluído
+P00608,2025-11-30 17:00,C0316,Campinas,Livros,Box Coleção,1,189.9,concluido
+P01088,2025-11-24 09:00,C0171,Salvador,Eletrônicos,Caixa de Som,1,329.9,cancelado
+P00844,2025-04-12 09:00,C0094,Rio de Janeiro,Moda,Mochila,1,179.9,Cancelado
+P00784,2025-12-17 20:00,C0351,Porto Alegre,Moda,Mochila,1,179.9,Concluído
+P00223,2025-12-19 18:00,C0243,São Paulo,Esportes,Halteres 5kg,2,149.9,Pendente
+P00180,2025-02-10 08:00,C0077,Belo Horizonte,Esportes,Garrafa Térmica,2,79.9,Concluído
+P00100,2025-05-17 16:00,C0148,Rio de Janeiro,Eletrônicos,Smartwatch,2,549.0,concluido
+P00758,12/09/2025 10:00,C0267,Brasília,Eletrônicos,Smartwatch,1,549.0,Concluído
+P00522,26/05/2025 17:00,C0210,São Paulo,Casa,Cafeteira,1,279.0, concluído 
+P00762,2025-03-17 13:00,C0086,Curitiba,Moda,Camiseta,1,59.9,Concluído
+P00023,2025-10-20 17:00,C0243,Recife,Casa,Jogo de Panelas,1,399.9,concluido
+P00357,01/01/2025 20:00,C0378,Porto Alegre,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00734,13/11/2025 13:00,C0277,Belo Horizonte,Esportes,Garrafa Térmica,1,79.9,CONCLUIDO
+P01180,11/07/2025 09:00,C0260,Rio de Janeiro,Moda,Mochila,3,179.9,Pendente
+P01146,09/09/2025 10:00,C0115,São Paulo,Livros,Romance,4,49.9,concluido
+P00612,28/01/2025 11:00,C0076,Fortaleza,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P01098,27/07/2025 08:00,C0004,Porto Alegre,Esportes,Garrafa Térmica,2,79.9, concluído 
+P00341,2025-01-09 17:00,C0135,São Paulo,Livros,Romance,3,49.9,pendente
+P00432,2025-01-10 18:00,C0376,São Paulo,Esportes,Tapete de Yoga,2,99.9,concluido
+P00835,2025-09-01 19:00,C0158,São Paulo,Casa,Luminária,4,129.9,CONCLUIDO
+P00218,09/10/2025 12:00,C0320,Porto Alegre,Esportes,Bola de Futebol,1,119.9,Pendente
+P00204,10/10/2025 18:00,C0067,Rio de Janeiro,Moda,Tênis Casual,3,299.9,concluido
+P00969,12/01/2025 10:00,C0052,São Paulo,Casa,Jogo de Panelas,2,399.9,concluido
+P00987,13/03/2025 17:00,C0157,Brasília,Eletrônicos,Caixa de Som,1,329.9,cancelado
+P00094,2025-02-11 17:00,C0222,Salvador,Livros,Box Coleção,2,189.9,concluido
+P00853,03/01/2025 12:00,C0196,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,concluido
+P00069,2025-08-27 19:00,C0189,São Paulo,Esportes,Tapete de Yoga,2,99.9, concluído 
+P00102,02/03/2025 18:00,C0256,Brasília,Eletrônicos,Carregador Turbo,1,89.9, concluído 
+P00285,15/12/2025 17:00,C0044,Salvador,Livros,Livro Técnico,1,119.9,concluido
+P00697,2025-05-21 21:00,C0380,São Paulo,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00086,07/02/2025 17:00,C0028,São Paulo,Livros,Box Coleção,2,189.9,pendente
+P00435,2025-07-26 08:00,C0373,Campinas,Casa,Jogo de Panelas,1,399.9,concluido
+P00850,13/11/2025 15:00,C0190,Curitiba,Moda,Tênis Casual,2,299.9,concluido
+P00154,10/01/2025 15:00,C0161,Curitiba,Eletrônicos,Carregador Turbo,1,89.9, concluído 
+P00076,2025-05-05 20:00,C0313,Porto Alegre,Moda,Jaqueta,1,249.9,Concluído
+P01076,2025-10-20 10:00,C0033,Porto Alegre,Livros,HQ,3,39.9,Concluído
+P00790,06/08/2025 19:00,C0058,São Paulo,Casa,Cafeteira,2,279.0,cancelado
+P00581,27/11/2025 10:00,C0055,São Paulo,Eletrônicos,Caixa de Som,1,329.9,Pendente
+P00447,22/08/2025 12:00,C0354,Recife,Livros,Box Coleção,2,189.9,CONCLUIDO
+P00704,09/11/2025 22:00,C0140,Rio de Janeiro,Moda,Jaqueta,1,249.9,concluido
+P00189,25/01/2025 21:00,C0140,São Paulo,Moda,Mochila,1,179.9,CANCELADO
+P00272,26/09/2025 08:00,C0039,Brasília,Esportes,Garrafa Térmica,2,79.9,cancelado
+P00237,2025-07-23 20:00,C0149,Fortaleza,Casa,Cafeteira,1,279.0,Concluído
+P00488,2025-05-13 14:00,C0323,Rio de Janeiro,Eletrônicos,Smartwatch,1,549.0,concluido
+P01194,2025-11-04 14:00,C0108,Brasília,Livros,Livro Técnico,4,119.9,Concluído
+P00560,2025-05-15 17:00,C0336,Brasília,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00118,2025-12-04 14:00,C0290,Fortaleza,Moda,Camiseta,2,59.9,Pendente
+P00638,15/06/2025 19:00,C0365,Salvador,Eletrônicos,Caixa de Som,2,329.9,concluido
+P01111,2025-06-26 16:00,C0351,São Paulo,Casa,Jogo de Panelas,2,399.9,concluido
+P00802,22/07/2025 14:00,C0053,Salvador,Eletrônicos,Smartwatch,3,549.0,concluido
+P00751,17/12/2025 09:00,C0172,Salvador,Moda,Tênis Casual,1,299.9,pendente
+P00513,2025-10-21 17:00,C0323,Belo Horizonte,Eletrônicos,Smartwatch,3,549.0,concluido
+P00634,22/09/2025 20:00,C0026,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,CANCELADO
+P00904,26/11/2025 11:00,C0320,Salvador,Livros,Box Coleção,2,189.9, concluído 
+P01049,25/12/2025 20:00,C0189,Rio de Janeiro,Eletrônicos,Caixa de Som,2,329.9,Cancelado
+P00913,29/10/2025 16:00,C0203,Fortaleza,Esportes,Bola de Futebol,1,119.9,CONCLUIDO
+P00127,20/01/2025 12:00,C0060,São Paulo,Casa,Cafeteira,3,279.0,concluido
+P00791,25/02/2025 08:00,C0263,Curitiba,Eletrônicos,Smartwatch,1,549.0,pendente
+P00830,10/12/2025 18:00,C0204,Brasília,Livros,HQ,2,39.9,concluido
+P00117,12/04/2025 14:00,C0055,São Paulo,Livros,HQ,1,39.9,Concluído
+P00474,17/12/2025 13:00,C0028,São Paulo,Livros,Box Coleção,1,189.9,CONCLUIDO
+P00741,11/03/2025 15:00,C0324,Rio de Janeiro,Livros,HQ,1,39.9,concluido
+P01044,25/06/2025 08:00,C0245,Belo Horizonte,Moda,Camiseta,2,59.9,concluido
+P00058,08/10/2025 15:00,C0244,Rio de Janeiro,Livros,Box Coleção,2,189.9,Cancelado
+P00604,2025-06-06 16:00,C0277,Curitiba,Livros,Romance,1,49.9, concluído 
+P00787,02/08/2025 15:00,C0060,Recife,Esportes,Garrafa Térmica,3,79.9,Concluído
+P00831,25/09/2025 18:00,C0269,São Paulo,Eletrônicos,Fone Bluetooth,3,189.9,concluido
+P00120,18/11/2025 09:00,C0331,São Paulo,Moda,Tênis Casual,2,299.9,concluido
+P00657,31/07/2025 22:00,C0267,São Paulo,Moda,Jaqueta,2,249.9,concluido
+P00966,2025-04-16 14:00,C0004,Rio de Janeiro,Moda,Jaqueta,1,249.9,concluido
+P00986,07/04/2025 14:00,C0358,Rio de Janeiro,Eletrônicos,Caixa de Som,1,329.9,Cancelado
+P00106,10/10/2025 20:00,C0234,Brasília,Moda,Mochila,3,179.9,Pendente
+P00636,2025-09-14 09:00,C0300,Brasília,Livros,Romance,2,49.9,concluido
+P00370,2025-03-30 13:00,C0096,São Paulo,Livros,Box Coleção,1,189.9,concluido
+P00269,09/01/2025 12:00,C0300,Curitiba,Casa,Jogo de Panelas,1,399.9,concluido
+P00656,2025-01-19 18:00,C0080,Curitiba,Livros,Box Coleção,3,189.9,Concluído
+P00820,2025-10-31 13:00,C0291,Recife,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00823,05/12/2025 21:00,C0240,São Paulo,Livros,Livro Técnico,2,119.9,cancelado
+P00047,14/05/2025 10:00,C0136,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00350,27/04/2025 19:00,C0023,Recife,Esportes,Garrafa Térmica,1,79.9,concluido
+P00774,13/03/2025 21:00,C0045,São Paulo,Livros,Box Coleção,1,189.9,Pendente
+P00196,2025-09-29 13:00,C0333,São Paulo,Eletrônicos,Smartwatch,4,549.0,concluido
+P00103,2025-08-30 11:00,C0075,Rio de Janeiro,Livros,Box Coleção,3,189.9,Concluído
+P00005,2025-08-24 16:00,C0194,São Paulo,Moda,Camiseta,1,59.9,CONCLUIDO
+P00620,14/09/2025 12:00,C0321,São Paulo,Moda,Tênis Casual,1,299.9,Pendente
+P00572,2025-02-16 10:00,C0112,Rio de Janeiro,Eletrônicos,Smartwatch,1,549.0,cancelado
+P00053,2025-03-28 18:00,C0264,Porto Alegre,Casa,Aspirador,2,459.0,concluido
+P00264,2025-01-27 12:00,C0310,Curitiba,Esportes,Tapete de Yoga,3,99.9,concluido
+P00597,2025-01-01 19:00,C0146,Curitiba,Livros,Box Coleção,1,189.9,Pendente
+P00444,2025-08-26 08:00,C0090,Fortaleza,Moda,Mochila,3,179.9,concluido
+P01030,2025-08-29 11:00,C0098,São Paulo,Moda,Tênis Casual,3,299.9, concluído 
+P00783,21/09/2025 11:00,C0094,Salvador,Moda,Camiseta,1,59.9,concluido
+P00838,18/04/2025 21:00,C0225,Curitiba,Casa,Luminária,3,129.9,cancelado
+P00907,04/05/2025 21:00,C0372,Rio de Janeiro,Eletrônicos,Caixa de Som,1,329.9, concluído 
+P00692,2025-08-27 16:00,C0313,São Paulo,Esportes,Halteres 5kg,1,149.9, concluído 
+P00305,2025-02-04 12:00,C0364,São Paulo,Livros,HQ,2,39.9,CONCLUIDO
+P00342,18/11/2025 19:00,C0213,Rio de Janeiro,Livros,HQ,1,39.9,CONCLUIDO
+P00937,16/12/2025 13:00,C0363,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,Pendente
+P00314,2025-09-06 10:00,C0197,Campinas,Moda,Camiseta,1,59.9,Concluído
+P00150,2025-11-07 15:00,C0111,Salvador,Livros,Box Coleção,1,189.9,Concluído
+P00125,2025-11-23 13:00,C0120,Belo Horizonte,Moda,Jaqueta,2,249.9,pendente
+P01097,13/12/2025 16:00,C0070,Belo Horizonte,Eletrônicos,Carregador Turbo,1,89.9,Pendente
+P00575,15/08/2025 11:00,C0018,São Paulo,Casa,Aspirador,2,459.0,concluido
+P00698,2025-07-09 20:00,C0359,São Paulo,Casa,Aspirador,1,459.0,Concluído
+P00665,22/02/2025 16:00,C0160,São Paulo,Livros,Romance,2,49.9,CONCLUIDO
+P00051,13/12/2025 19:00,C0316,Curitiba,Livros,Box Coleção,1,189.9,Cancelado
+P00921,18/07/2025 11:00,C0174,Belo Horizonte,Eletrônicos,Carregador Turbo,4,89.9,CANCELADO
+P00727,17/12/2025 17:00,C0165,Recife,Moda,Camiseta,2,59.9,cancelado
+P00800,2025-05-29 21:00,C0036,Fortaleza,Casa,Aspirador,2,459.0,pendente
+P00834,2025-12-25 09:00,C0217,Belo Horizonte,Livros,HQ,1,39.9,concluido
+P00354,17/06/2025 09:00,C0005,Rio de Janeiro,Moda,Mochila,1,179.9,cancelado
+P01187,19/05/2025 12:00,C0043,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00143,2025-12-10 09:00,C0341,Brasília,Esportes,Halteres 5kg,1,149.9,pendente
+P00471,24/03/2025 12:00,C0075,Recife,Casa,Luminária,2,129.9,concluido
+P00991,2025-11-24 22:00,C0088,São Paulo,Esportes,Bola de Futebol,1,119.9,concluido
+P00654,2025-02-04 12:00,C0282,Rio de Janeiro,Moda,Mochila,1,179.9, concluído 
+P00400,15/09/2025 17:00,C0293,Porto Alegre,Livros,Romance,2,49.9,concluido
+P01128,2025-07-25 17:00,C0095,São Paulo,Livros,Box Coleção,1,189.9,CONCLUIDO
+P00980,2025-08-15 11:00,C0039,Rio de Janeiro,Eletrônicos,Smartwatch,1,549.0,Cancelado
+P00321,2025-01-31 17:00,C0144,Curitiba,Casa,Jogo de Panelas,1,399.9,Pendente
+P00020,09/06/2025 14:00,C0333,Rio de Janeiro,Casa,Jogo de Panelas,3,399.9,Concluído
+P00685,17/11/2025 13:00,C0208,Rio de Janeiro,Livros,Box Coleção,1,189.9,CONCLUIDO
+P00036,08/12/2025 21:00,C0340,São Paulo,Esportes,Garrafa Térmica,3,79.9,concluido
+P00825,13/06/2025 21:00,C0033,Curitiba,Livros,Box Coleção,2,189.9,concluido
+P00506,2025-07-03 08:00,C0250,São Paulo,Casa,Aspirador,1,459.0,concluido
+P00828,13/05/2025 20:00,C0338,Belo Horizonte,Casa,Cafeteira,2,279.0,concluido
+P01181,06/05/2025 19:00,C0005,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00408,2025-05-24 21:00,C0357,Porto Alegre,Moda,Mochila,4,179.9,concluido
+P00818,2025-11-11 12:00,C0224,São Paulo,Moda,Tênis Casual,2,299.9,Pendente
+P00867,2025-07-18 20:00,C0332,Salvador,Casa,Jogo de Panelas,2,399.9,concluido
+P00538,2025-12-13 19:00,C0162,Rio de Janeiro,Livros,Livro Técnico,1,119.9,Concluído
+P00759,2025-08-31 13:00,C0378,Curitiba,Esportes,Tapete de Yoga,1,99.9,concluido
+P01103,26/08/2025 22:00,C0250,São Paulo,Esportes,Garrafa Térmica,1,79.9,Concluído
+P01186,01/02/2025 22:00,C0221,Campinas,Esportes,Bola de Futebol,1,119.9,concluido
+P00039,08/03/2025 18:00,C0083,Salvador,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00176,2025-02-12 20:00,C0231,Fortaleza,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00246,07/05/2025 18:00,C0042,Belo Horizonte,Esportes,Tapete de Yoga,1,99.9,concluido
+P00811,01/09/2025 16:00,C0260,São Paulo,Livros,Box Coleção,1,189.9,CONCLUIDO
+P01119,2025-05-27 15:00,C0311,São Paulo,Moda,Tênis Casual,1,299.9,pendente
+P01027,2025-07-04 14:00,C0242,Rio de Janeiro,Livros,Romance,1,49.9, concluído 
+P00785,07/01/2025 10:00,C0191,Salvador,Moda,Tênis Casual,1,299.9,pendente
+P00381,2025-09-27 21:00,C0038,Rio de Janeiro,Casa,Cafeteira,3,279.0,concluido
+P00490,29/05/2025 20:00,C0311,São Paulo,Esportes,Garrafa Térmica,2,79.9,Concluído
+P00155,2025-02-28 14:00,C0167,São Paulo,Livros,HQ,3,39.9,Concluído
+P00639,2025-11-21 13:00,C0363,Rio de Janeiro,Eletrônicos,Carregador Turbo,2,89.9,Concluído
+P00663,15/03/2025 20:00,C0265,Porto Alegre,Moda,Mochila,1,179.9, concluído 
+P00854,2025-10-25 10:00,C0258,Belo Horizonte,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00288,2025-02-22 08:00,C0284,São Paulo,Esportes,Bola de Futebol,1,119.9,concluido
+P00626,05/06/2025 15:00,C0327,Brasília,Livros,Box Coleção,1,189.9,cancelado
+P01161,2025-11-27 19:00,C0057,São Paulo,Moda,Jaqueta,3,249.9,concluido
+P00686,2025-04-07 16:00,C0185,Recife,Livros,Livro Técnico,1,119.9,Pendente
+P01050,2025-12-05 11:00,C0327,Brasília,Esportes,Bola de Futebol,2,119.9,concluido
+P00934,2025-12-01 10:00,C0247,São Paulo,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P00570,23/11/2025 15:00,C0140,Porto Alegre,Moda,Camiseta,1,59.9,concluido
+P01178,12/05/2025 20:00,C0333,Brasília,Moda,Jaqueta,3,249.9,Pendente
+P00735,2025-01-28 11:00,C0077,Porto Alegre,Casa,Luminária,4,129.9,Concluído
+P00793,2025-12-10 13:00,C0075,Recife,Casa,Jogo de Panelas,3,399.9,pendente
+P00018,2025-06-07 11:00,C0291,Brasília,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00128,10/12/2025 19:00,C0277,Rio de Janeiro,Livros,HQ,2,39.9,concluido
+P00323,22/05/2025 21:00,C0360,Fortaleza,Livros,Romance,1,49.9, concluído 
+P00256,2025-05-04 11:00,C0305,São Paulo,Esportes,Garrafa Térmica,1,79.9, concluído 
+P01009,2025-12-20 12:00,C0307,São Paulo,Eletrônicos,Carregador Turbo,2,89.9,cancelado
+P00928,03/04/2025 08:00,C0153,Rio de Janeiro,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00850,13/11/2025 15:00,C0190,Curitiba,Moda,Tênis Casual,2,299.9,concluido
+P00191,10/02/2025 14:00,C0093,Belo Horizonte,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00116,07/02/2025 15:00,C0301,São Paulo,Moda,Tênis Casual,4,299.9, concluído 
+P00975,2025-09-13 16:00,C0165,Porto Alegre,Livros,HQ,1,39.9,Concluído
+P01086,16/10/2025 18:00,C0262,Curitiba,Casa,Luminária,1,129.9,concluido
+P00607,2025-07-24 16:00,C0358,São Paulo,Moda,Camiseta,1,59.9,Concluído
+P00181,2025-05-02 12:00,C0123,Rio de Janeiro,Eletrônicos,Caixa de Som,2,329.9,Concluído
+P00302,2025-08-17 13:00,C0348,Curitiba,Esportes,Tapete de Yoga,1,99.9,concluido
+P00497,02/07/2025 10:00,C0121,São Paulo,Livros,HQ,2,39.9,pendente
+P00349,29/01/2025 15:00,C0086,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,concluido
+P01069,22/04/2025 20:00,C0377,Porto Alegre,Casa,Jogo de Panelas,1,399.9,Cancelado
+P00037,20/05/2025 12:00,C0368,Rio de Janeiro,Eletrônicos,Smartwatch,2,549.0,Cancelado
+P00745,17/06/2025 14:00,C0303,Brasília,Casa,Jogo de Panelas,3,399.9,CANCELADO
+P01116,2025-02-16 21:00,C0209,Belo Horizonte,Eletrônicos,Smartwatch,2,549.0,Pendente
+P01023,2025-11-08 21:00,C0165,São Paulo,Casa,Jogo de Panelas,2,399.9,concluido
+P00518,2025-03-18 17:00,C0244,Fortaleza,Esportes,Bola de Futebol,1,119.9,Cancelado
+P00373,03/09/2025 16:00,C0177,Brasília,Livros,HQ,1,39.9,concluido
+P00046,23/05/2025 13:00,C0205,Porto Alegre,Moda,Camiseta,2,59.9,concluido
+P00477,08/08/2025 12:00,C0067,São Paulo,Livros,Romance,2,49.9,concluido
+P00158,2025-11-27 21:00,C0053,São Paulo,Moda,Mochila,1,179.9,CONCLUIDO
+P01081,24/01/2025 16:00,C0151,Porto Alegre,Casa,Luminária,1,129.9,Concluído
+P00172,2025-08-13 08:00,C0347,Porto Alegre,Esportes,Tapete de Yoga,4,99.9,CONCLUIDO
+P00017,24/03/2025 16:00,C0272,Brasília,Casa,Luminária,1,129.9,Concluído
+P00512,2025-12-12 15:00,C0303,São Paulo,Eletrônicos,Carregador Turbo,2,89.9,concluido
+P00049,2025-07-06 14:00,C0341,Brasília,Esportes,Tapete de Yoga,2,99.9,CONCLUIDO
+P00192,17/08/2025 17:00,C0086,Porto Alegre,Moda,Mochila,1,179.9,concluido
+P00547,2025-04-06 16:00,C0138,Belo Horizonte,Esportes,Halteres 5kg,2,149.9,concluido
+P00516,26/10/2025 21:00,C0320,Porto Alegre,Esportes,Tapete de Yoga,1,99.9, concluído 
+P00659,17/11/2025 16:00,C0293,Curitiba,Moda,Jaqueta,1,249.9,concluido
+P01004,2025-04-10 14:00,C0129,São Paulo,Moda,Jaqueta,3,249.9,concluido
+P00829,29/01/2025 21:00,C0161,Curitiba,Livros,Romance,3,49.9,pendente
+P01037,05/08/2025 10:00,C0130,Porto Alegre,Eletrônicos,Smartwatch,1,549.0,Concluído
+P00481,31/05/2025 11:00,C0317,Belo Horizonte,Moda,Mochila,4,179.9,cancelado
+P00960,2025-01-31 10:00,C0224,Belo Horizonte,Casa,Cafeteira,2,279.0,concluido
+P01163,2025-12-30 11:00,C0081,São Paulo,Moda,Mochila,1,179.9,concluido
+P00284,17/06/2025 08:00,C0231,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,pendente
+P01063,08/06/2025 16:00,C0064,São Paulo,Eletrônicos,Caixa de Som,2,329.9,Concluído
+P00798,2025-02-26 16:00,C0185,Porto Alegre,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P01005,2025-08-25 09:00,C0337,São Paulo,Livros,Box Coleção,4,189.9,concluido
+P00226,30/07/2025 16:00,C0242,Fortaleza,Livros,Livro Técnico,2,119.9,concluido
+P00027,17/02/2025 22:00,C0122,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00283,14/09/2025 19:00,C0028,São Paulo,Casa,Cafeteira,1,279.0,concluido
+P01184,2025-06-18 09:00,C0310,Belo Horizonte,Casa,Aspirador,2,459.0,Concluído
+P00438,2025-03-05 16:00,C0360,São Paulo,Livros,Box Coleção,2,189.9,CONCLUIDO
+P00866,2025-02-17 14:00,C0123,Campinas,Esportes,Bola de Futebol,3,119.9,concluido
+P00365,2025-12-13 12:00,C0090,São Paulo,Esportes,Garrafa Térmica,1,79.9,Concluído
+P00230,2025-06-12 15:00,C0370,São Paulo,Casa,Aspirador,1,459.0,CONCLUIDO
+P00038,09/05/2025 22:00,C0027,São Paulo,Esportes,Bola de Futebol,1,119.9,concluido
+P00670,27/12/2025 17:00,C0323,Recife,Livros,Livro Técnico,2,119.9,CONCLUIDO
+P00750,2025-11-18 09:00,C0354,Rio de Janeiro,Livros,Romance,1,49.9,Concluído
+P00241,2025-09-21 13:00,C0343,São Paulo,Livros,Box Coleção,4,189.9,Concluído
+P00375,2025-03-23 09:00,C0124,São Paulo,Esportes,Tapete de Yoga,2,99.9,pendente
+P00470,2025-08-05 20:00,C0055,São Paulo,Livros,HQ,1,39.9,CONCLUIDO
+P00883,2025-06-20 08:00,C0366,Rio de Janeiro,Livros,Romance,1,49.9,Concluído
+P01058,2025-04-30 11:00,C0149,São Paulo,Livros,Box Coleção,1,189.9, concluído 
+P00424,29/03/2025 21:00,C0286,São Paulo,Moda,Mochila,1,179.9,concluido
+P00688,12/03/2025 18:00,C0234,Fortaleza,Casa,Cafeteira,2,279.0,pendente
+P00033,2025-05-16 14:00,C0331,São Paulo,Moda,Tênis Casual,1,299.9,cancelado
+P00640,2025-10-09 14:00,C0088,Brasília,Casa,Aspirador,1,459.0,CONCLUIDO
+P01135,19/12/2025 14:00,C0132,Fortaleza,Esportes,Garrafa Térmica,2,79.9,Concluído
+P00195,2025-07-16 17:00,C0079,Porto Alegre,Moda,Mochila,3,179.9,concluido
+P01140,27/09/2025 10:00,C0007,Curitiba,Livros,Romance,1,49.9,concluido
+P01148,04/11/2025 10:00,C0077,Fortaleza,Esportes,Halteres 5kg,2,149.9,CONCLUIDO
+P01019,11/01/2025 17:00,C0064,Rio de Janeiro,Eletrônicos,Smartwatch,2,549.0,cancelado
+P00504,10/03/2025 15:00,C0047,Rio de Janeiro,Casa,Luminária,1,129.9,CONCLUIDO
+P00916,2025-02-26 09:00,C0149,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P01034,2025-05-05 15:00,C0186,Curitiba,Livros,Livro Técnico,2,119.9, concluído 
+P00766,2025-08-23 22:00,C0003,Campinas,Livros,Livro Técnico,1,119.9,Concluído
+P01122,19/11/2025 19:00,C0022,Curitiba,Eletrônicos,Smartwatch,3,549.0,CONCLUIDO
+P00801,2025-01-07 18:00,C0054,Rio de Janeiro,Moda,Tênis Casual,1,299.9,CONCLUIDO
+P00580,13/09/2025 09:00,C0174,Brasília,Casa,Jogo de Panelas,4,399.9,CONCLUIDO
+P00161,2025-06-30 16:00,C0237,Rio de Janeiro,Esportes,Garrafa Térmica,1,79.9,Cancelado
+P01171,15/09/2025 20:00,C0013,Curitiba,Livros,Romance,1,49.9,CONCLUIDO
+P00681,2025-12-05 10:00,C0150,Rio de Janeiro,Eletrônicos,Smartwatch,1,549.0,concluido
+P00957,2025-08-26 20:00,C0318,Curitiba,Livros,Box Coleção,1,189.9,pendente
+P01165,02/09/2025 13:00,C0208,Recife,Eletrônicos,Carregador Turbo,1,89.9,cancelado
+P00163,2025-10-20 18:00,C0310,Belo Horizonte,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00822,10/12/2025 20:00,C0010,Curitiba,Esportes,Bola de Futebol,1,119.9,concluido
+P00706,2025-06-10 16:00,C0005,Recife,Moda,Tênis Casual,1,299.9,concluido
+P01051,2025-06-16 18:00,C0311,Belo Horizonte,Moda,Camiseta,2,59.9,cancelado
+P00878,05/06/2025 17:00,C0316,Rio de Janeiro,Livros,Box Coleção,2,189.9, concluído 
+P00896,29/12/2025 15:00,C0256,Salvador,Casa,Luminária,1,129.9,CONCLUIDO
+P00914,2025-08-02 21:00,C0259,São Paulo,Livros,Box Coleção,2,189.9,concluido
+P00363,2025-06-07 15:00,C0062,São Paulo,Casa,Aspirador,2,459.0,concluido
+P00153,2025-09-30 19:00,C0287,Recife,Casa,Aspirador,2,459.0,concluido
+P00728,2025-06-21 09:00,C0073,Salvador,Esportes,Tapete de Yoga,1,99.9,concluido
+P01048,22/08/2025 21:00,C0372,Recife,Eletrônicos,Fone Bluetooth,3,189.9,concluido
+P00510,2025-09-14 22:00,C0085,São Paulo,Livros,Romance,1,49.9,concluido
+P01038,30/07/2025 20:00,C0373,Fortaleza,Livros,HQ,1,39.9,Concluído
+P00104,22/05/2025 20:00,C0213,Rio de Janeiro,Casa,Cafeteira,2,279.0,concluido
+P00587,19/02/2025 16:00,C0023,Recife,Moda,Camiseta,1,59.9,Cancelado
+P01095,06/06/2025 18:00,C0157,Rio de Janeiro,Livros,Livro Técnico,1,119.9,concluido
+P00054,2025-04-26 20:00,C0013,São Paulo,Casa,Luminária,4,129.9,CONCLUIDO
+P00152,2025-03-12 20:00,C0168,São Paulo,Moda,Tênis Casual,1,299.9,Concluído
+P00404,2025-08-01 10:00,C0302,Curitiba,Livros,Romance,4,49.9,concluido
+P00208,2025-01-15 09:00,C0329,Salvador,Esportes,Garrafa Térmica,1,79.9,concluido
+P01169,11/06/2025 09:00,C0005,Campinas,Eletrônicos,Fone Bluetooth,2,189.9,pendente
+P00009,17/12/2025 13:00,C0029,São Paulo,Esportes,Tapete de Yoga,1,99.9,concluido
+P01015,04/06/2025 20:00,C0053,Porto Alegre,Casa,Aspirador,2,459.0,pendente
+P00453,06/01/2025 18:00,C0259,Recife,Esportes,Garrafa Térmica,3,79.9,Cancelado
+P00254,2025-01-12 12:00,C0369,Belo Horizonte,Casa,Cafeteira,1,279.0,cancelado
+P00897,2025-03-04 21:00,C0213,Salvador,Moda,Tênis Casual,1,299.9,Cancelado
+P00856,09/08/2025 12:00,C0135,Curitiba,Moda,Mochila,2,179.9,concluido
+P00881,2025-06-04 20:00,C0243,Rio de Janeiro,Casa,Cafeteira,1,279.0,pendente
+P01167,2025-10-05 09:00,C0306,São Paulo,Moda,Tênis Casual,3,299.9,concluido
+P00624,09/08/2025 22:00,C0075,Porto Alegre,Esportes,Tapete de Yoga,1,99.9,concluido
+P00346,2025-01-07 19:00,C0006,São Paulo,Casa,Cafeteira,4,279.0,Concluído
+P01064,30/05/2025 19:00,C0031,Campinas,Casa,Aspirador,1,459.0,cancelado
+P00263,2025-05-05 12:00,C0332,São Paulo,Casa,Aspirador,1,459.0,concluido
+P00151,2025-09-27 18:00,C0113,Rio de Janeiro,Moda,Jaqueta,1,249.9,concluido
+P00473,02/05/2025 16:00,C0357,São Paulo,Esportes,Bola de Futebol,2,119.9,pendente
+P00641,16/03/2025 10:00,C0027,Rio de Janeiro,Casa,Jogo de Panelas,1,399.9,cancelado
+P00278,2025-07-27 14:00,C0244,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P01164,2025-07-25 17:00,C0201,São Paulo,Casa,Jogo de Panelas,2,399.9,Concluído
+P00551,2025-09-07 12:00,C0291,São Paulo,Casa,Luminária,1,129.9,concluido
+P00929,12/07/2025 21:00,C0027,São Paulo,Moda,Mochila,2,179.9,CONCLUIDO
+P00489,25/11/2025 19:00,C0300,São Paulo,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P01115,2025-04-28 09:00,C0020,São Paulo,Esportes,Tapete de Yoga,1,99.9,concluido
+P00147,2025-06-29 08:00,C0074,Curitiba,Moda,Mochila,1,179.9,concluido
+P00403,2025-05-22 16:00,C0007,Salvador,Livros,HQ,2,39.9,Concluído
+P00955,04/06/2025 17:00,C0034,São Paulo,Livros,Romance,1,49.9,concluido
+P01159,2025-03-17 13:00,C0126,São Paulo,Casa,Cafeteira,1,279.0,cancelado
+P00660,2025-12-30 08:00,C0045,Belo Horizonte,Moda,Mochila,1,179.9,Concluído
+P00464,27/10/2025 15:00,C0091,Porto Alegre,Esportes,Bola de Futebol,1,119.9,cancelado
+P00187,11/03/2025 09:00,C0235,São Paulo,Livros,Livro Técnico,1,119.9,cancelado
+P00609,15/06/2025 18:00,C0046,São Paulo,Moda,Jaqueta,1,249.9,concluido
+P00144,2025-11-04 12:00,C0296,Belo Horizonte,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00752,2025-02-26 14:00,C0317,São Paulo,Moda,Camiseta,1,59.9,CONCLUIDO
+P00982,09/05/2025 12:00,C0350,Recife,Casa,Luminária,1,129.9,CONCLUIDO
+P00198,22/12/2025 22:00,C0103,São Paulo,Esportes,Halteres 5kg,3,149.9,Concluído
+P00884,2025-01-19 15:00,C0263,Curitiba,Esportes,Halteres 5kg,2,149.9,CONCLUIDO
+P00280,19/05/2025 08:00,C0351,Brasília,Esportes,Bola de Futebol,3,119.9,Concluído
+P00294,10/06/2025 10:00,C0164,São Paulo,Casa,Aspirador,2,459.0,Concluído
+P01123,27/12/2025 15:00,C0039,Brasília,Casa,Jogo de Panelas,2,399.9,concluido
+P00401,27/03/2025 11:00,C0065,São Paulo,Livros,Livro Técnico,1,119.9, concluído 
+P00123,08/02/2025 10:00,C0116,Fortaleza,Eletrônicos,Carregador Turbo,2,89.9,Pendente
+P00203,2025-10-22 09:00,C0163,Curitiba,Livros,Box Coleção,1,189.9, concluído 
+P00836,2025-05-10 16:00,C0328,Brasília,Eletrônicos,Smartwatch,1,549.0,cancelado
+P00247,01/02/2025 21:00,C0259,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P01174,2025-06-23 12:00,C0221,São Paulo,Livros,Livro Técnico,2,119.9, concluído 
+P01162,06/01/2025 14:00,C0349,Brasília,Casa,Jogo de Panelas,1,399.9, concluído 
+P00385,2025-10-18 08:00,C0163,Brasília,Esportes,Bola de Futebol,4,119.9,concluido
+P00855,2025-12-30 16:00,C0134,São Paulo,Eletrônicos,Caixa de Som,1,329.9,concluido
+P00220,2025-03-12 19:00,C0243,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,189.9,CANCELADO
+P00642,2025-11-17 10:00,C0068,Campinas,Livros,HQ,1,39.9,cancelado
+P00002,2025-01-17 08:00,C0120,Belo Horizonte,Esportes,Bola de Futebol,1,119.9,concluido
+P00113,24/01/2025 13:00,C0151,Rio de Janeiro,Moda,Camiseta,1,59.9,concluido
+P00699,13/02/2025 10:00,C0079,Recife,Eletrônicos,Caixa de Som,2,329.9,Concluído
+P00952,2025-02-25 15:00,C0175,Recife,Moda,Tênis Casual,2,299.9,Concluído
+P01113,08/05/2025 12:00,C0135,Campinas,Esportes,Tapete de Yoga,1,99.9,cancelado
+P00442,2025-05-01 08:00,C0046,Fortaleza,Livros,HQ,2,39.9,CONCLUIDO
+P00664,2025-09-25 09:00,C0023,Porto Alegre,Livros,Box Coleção,1,189.9,concluido
+P01177,04/02/2025 12:00,C0181,São Paulo,Moda,Tênis Casual,1,299.9,cancelado
+P00318,07/10/2025 11:00,C0053,Salvador,Eletrônicos,Carregador Turbo,2,89.9,concluido
+P00649,26/09/2025 11:00,C0314,São Paulo,Moda,Jaqueta,1,249.9,Pendente
+P00710,21/12/2025 22:00,C0166,São Paulo,Moda,Jaqueta,2,249.9,concluido
+P00973,2025-03-18 13:00,C0323,Salvador,Esportes,Halteres 5kg,3,149.9,Cancelado
+P00628,2025-04-29 18:00,C0041,Porto Alegre,Esportes,Tapete de Yoga,1,99.9,Concluído
+P00633,2025-09-24 09:00,C0022,Fortaleza,Esportes,Garrafa Térmica,1,79.9,Concluído
+P01121,29/10/2025 16:00,C0122,Porto Alegre,Moda,Mochila,1,179.9,concluido
+P01141,09/03/2025 11:00,C0138,São Paulo,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P00796,16/09/2025 21:00,C0188,Porto Alegre,Eletrônicos,Smartwatch,1,549.0,CONCLUIDO
+P00646,2025-06-19 22:00,C0056,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,CONCLUIDO
+P01013,2025-04-20 09:00,C0089,São Paulo,Eletrônicos,Smartwatch,2,549.0,concluido
+P00557,2025-05-19 22:00,C0186,Salvador,Esportes,Bola de Futebol,1,119.9,Concluído
+P00682,19/10/2025 20:00,C0156,Brasília,Moda,Mochila,3,179.9, concluído 
+P00578,2025-11-21 14:00,C0086,Salvador,Eletrônicos,Smartwatch,1,549.0,concluido
+P00525,31/07/2025 16:00,C0248,São Paulo,Livros,Livro Técnico,1,119.9,Concluído
+P01060,2025-07-18 14:00,C0187,Salvador,Eletrônicos,Smartwatch,3,549.0,concluido
+P00541,2025-05-16 11:00,C0128,Recife,Casa,Jogo de Panelas,1,399.9,cancelado
+P00749,21/08/2025 15:00,C0361,Rio de Janeiro,Esportes,Garrafa Térmica,2,79.9,concluido
+P01144,23/01/2025 09:00,C0053,Belo Horizonte,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P00485,2025-11-17 09:00,C0323,Salvador,Casa,Cafeteira,3,279.0,Concluído
+P00096,2025-04-03 17:00,C0252,Campinas,Livros,HQ,1,39.9,Concluído
+P01021,2025-06-18 10:00,C0330,Salvador,Casa,Aspirador,1,459.0,cancelado
+P00564,27/06/2025 15:00,C0046,Rio de Janeiro,Esportes,Halteres 5kg,1,149.9,concluido
+P00743,23/11/2025 17:00,C0296,Campinas,Moda,Tênis Casual,3,299.9,concluido
+P00864,18/06/2025 08:00,C0232,Rio de Janeiro,Esportes,Garrafa Térmica,2,79.9, concluído 
+P00892,2025-02-02 13:00,C0317,São Paulo,Esportes,Garrafa Térmica,1,79.9,Concluído
+P01039,2025-05-18 19:00,C0204,Porto Alegre,Moda,Tênis Casual,1,299.9,concluido
+P00207,2025-10-31 17:00,C0338,Curitiba,Eletrônicos,Smartwatch,3,549.0,concluido
+P00393,2025-12-05 12:00,C0050,São Paulo,Esportes,Halteres 5kg,1,149.9,Cancelado
+P00795,28/09/2025 11:00,C0145,São Paulo,Esportes,Garrafa Térmica,2,79.9,concluido
+P00871,27/09/2025 18:00,C0043,São Paulo,Casa,Aspirador,1,459.0,pendente
+P00398,09/12/2025 13:00,C0212,Campinas,Eletrônicos,Fone Bluetooth,1,189.9,Concluído
+P00767,29/05/2025 20:00,C0294,Porto Alegre,Moda,Jaqueta,2,249.9, concluído 
+P01134,2025-05-24 10:00,C0009,Belo Horizonte,Moda,Tênis Casual,4,299.9,cancelado
+P01029,2025-05-12 14:00,C0233,São Paulo,Casa,Jogo de Panelas,1,399.9,Concluído
+P00643,2025-09-12 21:00,C0003,Curitiba,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00613,2025-08-19 15:00,C0108,Salvador,Eletrônicos,Caixa de Som,1,329.9,Concluído
+P00961,2025-03-17 15:00,C0176,São Paulo,Esportes,Tapete de Yoga,4,99.9,Concluído
+P00726,2025-02-02 20:00,C0173,Recife,Esportes,Tapete de Yoga,4,99.9,CONCLUIDO
+P00684,01/01/2025 19:00,C0184,São Paulo,Moda,Camiseta,1,59.9,concluido
+P00099,2025-07-31 08:00,C0186,Curitiba,Eletrônicos,Carregador Turbo,1,89.9,Concluído
+P00805,2025-08-21 09:00,C0251,Belo Horizonte,Moda,Tênis Casual,2,299.9,concluido
+P00407,2025-12-20 11:00,C0244,Brasília,Livros,HQ,3,39.9,concluido
+P00503,2025-01-19 16:00,C0277,Belo Horizonte,Esportes,Tapete de Yoga,2,99.9,concluido
+P01072,2025-03-02 11:00,C0155,Porto Alegre,Casa,Cafeteira,4,279.0,CONCLUIDO
+P01057,22/10/2025 20:00,C0034,Curitiba,Moda,Tênis Casual,1,299.9, concluído 
+P00930,2025-02-28 12:00,C0238,Belo Horizonte,Livros,Box Coleção,1,189.9,concluido
+P00780,25/10/2025 15:00,C0133,Curitiba,Eletrônicos,Caixa de Som,1,329.9, concluído 
+P00201,2025-05-02 20:00,C0185,Belo Horizonte,Casa,Jogo de Panelas,1,399.9,cancelado
+P00135,27/09/2025 09:00,C0244,Rio de Janeiro,Casa,Aspirador,1,459.0,CONCLUIDO
+P01052,01/09/2025 18:00,C0052,Salvador,Moda,Jaqueta,1,249.9,concluido
+P00041,2025-03-07 08:00,C0021,Fortaleza,Casa,Aspirador,1,459.0,concluido
+P01018,08/11/2025 22:00,C0196,Belo Horizonte,Moda,Camiseta,2,59.9,Concluído
+P00231,26/06/2025 20:00,C0149,São Paulo,Livros,Box Coleção,4,189.9,concluido
+P00379,2025-11-05 11:00,C0245,São Paulo,Eletrônicos,Smartwatch,3,549.0,concluido
+P00289,2025-05-30 14:00,C0044,Porto Alegre,Livros,Romance,1,49.9,Pendente
+P00419,19/09/2025 18:00,C0192,Curitiba,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00392,2025-03-22 08:00,C0106,Campinas,Esportes,Bola de Futebol,1,119.9,Concluído
+P00593,24/02/2025 20:00,C0184,Porto Alegre,Casa,Aspirador,2,459.0,Concluído
+P01087,2025-01-14 17:00,C0139,São Paulo,Livros,Box Coleção,1,189.9,Concluído
+P00648,07/08/2025 21:00,C0150,Belo Horizonte,Livros,Romance,1,49.9,Cancelado
+P00521,29/10/2025 20:00,C0357,Curitiba,Livros,HQ,1,39.9,concluido
+P00065,2025-11-26 14:00,C0237,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00015,2025-02-27 12:00,C0233,São Paulo,Moda,Mochila,2,179.9, concluído 
+P01065,2025-12-25 19:00,C0092,Recife,Casa,Jogo de Panelas,2,399.9,concluido
+P00493,2025-03-05 08:00,C0306,Rio de Janeiro,Esportes,Tapete de Yoga,1,99.9,concluido
+P00380,01/04/2025 22:00,C0166,São Paulo,Casa,Luminária,1,129.9, concluído 
+P00188,2025-06-08 16:00,C0279,Belo Horizonte,Eletrônicos,Caixa de Som,1,329.9,CONCLUIDO
+P00764,2025-08-14 12:00,C0106,Curitiba,Esportes,Tapete de Yoga,1,99.9,concluido
+P00217,2025-01-24 14:00,C0288,São Paulo,Livros,HQ,1,39.9,concluido
+P00792,2025-06-04 18:00,C0050,Salvador,Eletrônicos,Fone Bluetooth,3,189.9,concluido
+P01077,21/07/2025 16:00,C0272,Belo Horizonte,Livros,Romance,1,49.9,CONCLUIDO
+P00879,2025-02-14 10:00,C0098,São Paulo,Livros,HQ,1,39.9,Pendente
+P00338,23/09/2025 17:00,C0201,São Paulo,Moda,Tênis Casual,1,299.9,CANCELADO
+P00720,13/01/2025 19:00,C0123,Belo Horizonte,Eletrônicos,Smartwatch,1,549.0,Concluído
+P00296,16/12/2025 20:00,C0373,Belo Horizonte,Esportes,Tapete de Yoga,2,99.9,Concluído
+P01017,31/03/2025 18:00,C0353,Rio de Janeiro,Casa,Luminária,3,129.9,Concluído
+P00456,2025-12-01 08:00,C0212,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,cancelado
+P00816,2025-01-11 19:00,C0012,Campinas,Livros,HQ,1,39.9,concluido
+P00270,14/07/2025 17:00,C0256,Belo Horizonte,Moda,Tênis Casual,3,299.9,concluido
+P00996,2025-05-22 11:00,C0074,Rio de Janeiro,Casa,Aspirador,2,459.0,CONCLUIDO
+P00202,2025-11-10 22:00,C0159,Rio de Janeiro,Esportes,Tapete de Yoga,2,99.9,Concluído
+P00162,11/11/2025 17:00,C0237,Curitiba,Eletrônicos,Fone Bluetooth,4,189.9, concluído 
+P00730,2025-09-07 09:00,C0092,Brasília,Casa,Cafeteira,2,279.0,CONCLUIDO
+P00402,2025-11-01 12:00,C0373,Brasília,Casa,Jogo de Panelas,1,399.9,concluido
+P00703,2025-07-15 18:00,C0272,Porto Alegre,Moda,Jaqueta,1,249.9,pendente
+P01130,2025-03-29 11:00,C0122,São Paulo,Esportes,Garrafa Térmica,2,79.9,pendente
+P00566,03/06/2025 08:00,C0150,Curitiba,Livros,Box Coleção,2,189.9,Concluído
+P01022,13/01/2025 11:00,C0170,Rio de Janeiro,Livros,HQ,1,39.9,concluido
+P01026,2025-11-07 11:00,C0296,Rio de Janeiro,Livros,Livro Técnico,2,119.9,concluido
+P01105,13/02/2025 16:00,C0079,Rio de Janeiro,Livros,Livro Técnico,3,119.9,concluido
+P00206,09/05/2025 11:00,C0283,São Paulo,Moda,Camiseta,2,59.9,CONCLUIDO
+P00035,2025-05-06 13:00,C0225,Recife,Moda,Camiseta,2,59.9,CONCLUIDO
+P00776,12/10/2025 15:00,C0071,São Paulo,Livros,Livro Técnico,2,119.9,concluido
+P00509,2025-07-12 22:00,C0208,Rio de Janeiro,Eletrônicos,Caixa de Som,3,329.9,Concluído
+P00839,2025-05-21 21:00,C0252,Belo Horizonte,Livros,Romance,1,49.9,Cancelado
+P00092,28/11/2025 10:00,C0073,São Paulo,Eletrônicos,Smartwatch,1,549.0,concluido
+P00898,2025-05-27 16:00,C0137,Rio de Janeiro,Livros,HQ,2,39.9,concluido
+P00565,01/01/2025 16:00,C0070,Rio de Janeiro,Moda,Camiseta,1,59.9,concluido
+P00777,04/06/2025 21:00,C0253,Belo Horizonte,Livros,Romance,1,49.9,concluido
+P00242,2025-05-14 14:00,C0137,Brasília,Casa,Cafeteira,1,279.0, concluído 
+P00014,11/10/2025 21:00,C0349,Porto Alegre,Livros,HQ,2,39.9,Concluído
+P00316,21/05/2025 11:00,C0087,Salvador,Moda,Camiseta,1,59.9,cancelado
+P00601,07/09/2025 21:00,C0360,Curitiba,Livros,Livro Técnico,3,119.9,CONCLUIDO
+P00388,17/07/2025 15:00,C0086,Fortaleza,Eletrônicos,Fone Bluetooth,1,189.9,concluido
+P00167,20/06/2025 09:00,C0073,Brasília,Esportes,Tapete de Yoga,1,99.9,CONCLUIDO
+P00841,22/12/2025 08:00,C0329,Curitiba,Moda,Jaqueta,2,249.9,cancelado
+P00021,2025-02-02 13:00,C0284,São Paulo,Casa,Jogo de Panelas,1,399.9,concluido
+P00647,22/08/2025 19:00,C0019,São Paulo,Esportes,Tapete de Yoga,1,99.9,concluido
+P01155,2025-05-01 13:00,C0009,Rio de Janeiro,Casa,Cafeteira,1,279.0,concluido
+P00832,18/06/2025 21:00,C0200,Recife,Eletrônicos,Caixa de Som,2,329.9,pendente
+P00563,2025-10-30 17:00,C0326,Fortaleza,Esportes,Tapete de Yoga,1,99.9,CONCLUIDO
+P00059,2025-11-17 11:00,C0040,Porto Alegre,Moda,Jaqueta,1,249.9,concluido
+P00687,06/01/2025 09:00,C0074,Porto Alegre,Casa,Jogo de Panelas,1,399.9,Concluído
+P00958,22/09/2025 13:00,C0056,São Paulo,Eletrônicos,Carregador Turbo,1,89.9,concluido
+P00190,2025-06-23 10:00,C0255,Rio de Janeiro,Livros,Box Coleção,2,189.9,concluido
+P00976,2025-05-18 17:00,C0299,Curitiba,Livros,Box Coleção,1,189.9,CANCELADO
+P00700,05/12/2025 15:00,C0086,São Paulo,Livros,Livro Técnico,2,119.9,concluido
+P00511,22/03/2025 13:00,C0061,Porto Alegre,Casa,Jogo de Panelas,1,399.9,concluido
+P01083,03/06/2025 21:00,C0069,Curitiba,Casa,Jogo de Panelas,1,399.9,concluido
+P00475,21/11/2025 19:00,C0189,Salvador,Livros,Livro Técnico,1,119.9,CONCLUIDO
+P00857,26/03/2025 13:00,C0252,Salvador,Moda,Jaqueta,1,249.9,Cancelado
+P00748,03/05/2025 18:00,C0009,Belo Horizonte,Moda,Mochila,1,179.9, concluído 
+P00253,2025-12-01 21:00,C0092,Campinas,Esportes,Tapete de Yoga,1,99.9,concluido
+P00022,2025-02-04 22:00,C0170,São Paulo,Eletrônicos,Smartwatch,1,549.0,CONCLUIDO
+P00460,2025-12-26 09:00,C0085,Belo Horizonte,Esportes,Halteres 5kg,2,149.9, concluído 
+P01185,2025-01-20 16:00,C0241,São Paulo,Moda,Jaqueta,1,249.9,Concluído
+P00277,2025-08-24 17:00,C0357,São Paulo,Moda,Jaqueta,2,249.9,Cancelado
+P00956,19/02/2025 17:00,C0120,Fortaleza,Livros,Box Coleção,2,189.9,CONCLUIDO
+P00171,05/12/2025 13:00,C0317,São Paulo,Esportes,Garrafa Térmica,1,79.9,concluido
+P00386,2025-09-12 10:00,C0040,São Paulo,Esportes,Garrafa Térmica,4,79.9,concluido
+P00806,04/02/2025 15:00,C0092,Rio de Janeiro,Eletrônicos,Fone Bluetooth,2,189.9,concluido
+P00344,28/10/2025 18:00,C0333,Porto Alegre,Moda,Jaqueta,1,249.9, concluído 
+P00770,12/01/2025 09:00,C0229,Porto Alegre,Moda,Tênis Casual,4,299.9,Pendente
+P00131,2025-02-16 18:00,C0328,Curitiba,Eletrônicos,Carregador Turbo,1,89.9,cancelado
+P00872,18/03/2025 10:00,C0154,Recife,Livros,HQ,1,39.9,concluido
+P01124,2025-10-01 19:00,C0066,São Paulo,Livros,Livro Técnico,1,119.9,concluido
+P00088,15/08/2025 12:00,C0220,Rio de Janeiro,Livros,Box Coleção,2,189.9,CONCLUIDO
+P00331,2025-08-08 18:00,C0049,São Paulo,Moda,Tênis Casual,1,299.9,concluido
+P00467,26/12/2025 16:00,C0365,Salvador,Esportes,Halteres 5kg,1,149.9,concluido
+P00122,26/03/2025 12:00,C0247,Campinas,Moda,Mochila,1,179.9,Cancelado
+P01045,07/12/2025 17:00,C0022,São Paulo,Moda,Camiseta,1,59.9,concluido
+P01096,2025-05-03 09:00,C0030,São Paulo,Eletrônicos,Fone Bluetooth,1,189.9,pendente
+P01131,19/05/2025 21:00,C0329,Campinas,Moda,Tênis Casual,4,299.9,concluido
+P00861,26/10/2025 08:00,C0293,São Paulo,Moda,Tênis Casual,3,299.9,concluido
+P01127,11/09/2025 18:00,C0263,Campinas,Casa,Aspirador,1,459.0,cancelado
